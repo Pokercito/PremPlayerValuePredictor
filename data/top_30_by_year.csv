@@ -1,0 +1,695 @@
+﻿year,ranking,name,position,sub_position,current_club_name,market_value_in_eur,date
+2000,1,Fadel Gobitaka,Attack,Left Winger,Standard Liège,150000,2000-01-20
+2001,1,Julien Serrano,Defender,Left-Back,Livingston FC,100000,2001-07-20
+2003,1,Gabriel Tamas,Defender,Centre-Back,West Bromwich Albion,900000,2003-12-15
+2003,2,Florin Cernat,Midfield,Attacking Midfield,Caykur Rizespor,400000,2003-12-09
+2004,1,Wayne Rooney,Attack,Centre-Forward,Manchester United,37000000,2004-10-13
+2004,2,José Antonio Reyes,Attack,Right Winger,RCD Espanyol Barcelona,35000000,2004-10-04
+2004,3,Francesco Totti,Attack,Second Striker,Associazione Sportiva Roma,35000000,2004-10-04
+2004,4,Ricardo Carvalho,Defender,Centre-Back,AS Monaco,30000000,2004-10-04
+2004,5,Didier Drogba,Attack,Centre-Forward,Chelsea FC,30000000,2004-10-04
+2004,6,David Beckham,Midfield,Right Midfield,Paris Saint-Germain,28000000,2004-12-28
+2004,7,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,27000000,2004-12-20
+2004,8,Kaká,Midfield,Attacking Midfield,AC Milan,26000000,2004-10-04
+2004,9,Rio Ferdinand,Defender,Centre-Back,Queens Park Rangers,25000000,2004-10-04
+2004,10,Pablo Aimar,Midfield,Attacking Midfield,SL Benfica,25000000,2004-10-04
+2004,11,Ryan Giggs,Midfield,Left Midfield,Manchester United,25000000,2004-10-04
+2004,12,Paul Scholes,Midfield,Central Midfield,Manchester United,25000000,2004-10-04
+2004,13,Antonio Cassano,Attack,Second Striker,UC Sampdoria,25000000,2004-10-04
+2004,14,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,25000000,2004-11-29
+2004,15,Iker Casillas,Goalkeeper,Goalkeeper,FC Porto,25000000,2004-12-28
+2004,16,Carles Puyol,Defender,Centre-Back,FC Barcelona,22500000,2004-12-20
+2004,17,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,22000000,2004-10-04
+2004,18,Dejan Stankovic,Midfield,Central Midfield,Inter Milan,22000000,2004-10-04
+2004,19,Joaquín,Attack,Right Winger,Real Betis Balompié,22000000,2004-12-17
+2004,20,Michael Owen,Attack,Centre-Forward,Stoke City,22000000,2004-12-28
+2004,21,Xavi,Midfield,Central Midfield,FC Barcelona,21000000,2004-12-20
+2004,22,Paulo Ferreira,Defender,Right-Back,Chelsea FC,20000000,2004-10-04
+2004,23,Djibril Cissé,Attack,Centre-Forward,SC Bastia,20000000,2004-10-04
+2004,24,Andrea Pirlo,Midfield,Defensive Midfield,Juventus FC,20000000,2004-10-04
+2004,25,Alberto Gilardino,Attack,Centre-Forward,Delfino Pescara 1936,20000000,2004-10-04
+2004,26,Arjen Robben,Attack,Right Winger,FC Groningen,20000000,2004-12-03
+2004,27,Frank Lampard,Midfield,Central Midfield,Manchester City,19500000,2004-10-04
+2004,28,Louis Saha,Attack,Centre-Forward,Società Sportiva Lazio S.p.A.,18000000,2004-10-04
+2004,29,Scott Parker,Midfield,Central Midfield,Fulham FC,18000000,2004-10-04
+2004,30,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,18000000,2004-10-04
+2005,1,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,36500000,2005-10-17
+2005,2,Wayne Rooney,Attack,Centre-Forward,Manchester United,36000000,2005-08-14
+2005,3,Gianluigi Buffon,Goalkeeper,Goalkeeper,Juventus FC,35000000,2005-07-28
+2005,4,Frank Lampard,Midfield,Central Midfield,Manchester City,35000000,2005-10-17
+2005,5,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,31000000,2005-06-21
+2005,6,Steven Gerrard,Midfield,Central Midfield,Liverpool FC,30000000,2005-02-03
+2005,7,Kaká,Midfield,Attacking Midfield,AC Milan,30000000,2005-07-29
+2005,8,Alberto Gilardino,Attack,Centre-Forward,Delfino Pescara 1936,30000000,2005-07-29
+2005,9,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,28000000,2005-07-28
+2005,10,John Terry,Defender,Centre-Back,Chelsea FC,28000000,2005-10-17
+2005,11,Arjen Robben,Attack,Right Winger,FC Groningen,27500000,2005-10-17
+2005,12,Sergio Ramos,Defender,Centre-Back,CF Monterrey,27000000,2005-08-31
+2005,13,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,26500000,2005-10-18
+2005,14,Rio Ferdinand,Defender,Centre-Back,Queens Park Rangers,26500000,2005-10-18
+2005,15,Didier Drogba,Attack,Centre-Forward,Chelsea FC,26000000,2005-10-17
+2005,16,Júlio Baptista,Midfield,Attacking Midfield,Málaga CF,25000000,2005-02-15
+2005,17,Robinho,Attack,Left Winger,Basaksehir FK,25000000,2005-07-23
+2005,18,Andrea Pirlo,Midfield,Defensive Midfield,Juventus FC,25000000,2005-07-29
+2005,19,Antonio Cassano,Attack,Second Striker,UC Sampdoria,24000000,2005-07-28
+2005,20,Lúcio,Defender,Centre-Back,Juventus FC,23500000,2005-09-04
+2005,21,Shaun Wright-Phillips,Attack,Right Winger,Queens Park Rangers,23000000,2005-10-18
+2005,22,Petr Cech,Goalkeeper,Goalkeeper,Arsenal FC,22000000,2005-10-17
+2005,23,José Antonio Reyes,Attack,Right Winger,RCD Espanyol Barcelona,19000000,2005-10-17
+2005,24,Xabi Alonso,Midfield,Defensive Midfield,Bayern Munich,19000000,2005-10-29
+2005,25,Ashley Cole,Defender,Left-Back,Associazione Sportiva Roma,18750000,2005-10-17
+2005,26,Ricardo Carvalho,Defender,Centre-Back,AS Monaco,18500000,2005-10-17
+2005,27,Djibril Cissé,Attack,Centre-Forward,SC Bastia,18500000,2005-10-29
+2005,28,Walter Samuel,Defender,Centre-Back,Inter Milan,18000000,2005-07-29
+2005,29,Esteban Cambiasso,Midfield,Defensive Midfield,Olympiakos Syndesmos Filathlon Peiraios,16000000,2005-07-29
+2005,30,Damien Duff,Midfield,Right Midfield,Fulham FC,16000000,2005-10-17
+2006,1,Frank Lampard,Midfield,Central Midfield,Manchester City,38500000,2006-06-14
+2006,2,Francesco Totti,Attack,Second Striker,Associazione Sportiva Roma,37000000,2006-04-02
+2006,3,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,36000000,2006-01-20
+2006,4,Wayne Rooney,Attack,Centre-Forward,Manchester United,36000000,2006-06-14
+2006,5,Kaká,Midfield,Attacking Midfield,AC Milan,35000000,2006-04-09
+2006,6,Steven Gerrard,Midfield,Central Midfield,Liverpool FC,34000000,2006-06-14
+2006,7,Gianluigi Buffon,Goalkeeper,Goalkeeper,Juventus FC,30000000,2006-04-09
+2006,8,John Terry,Defender,Centre-Back,Chelsea FC,30000000,2006-06-14
+2006,9,Miroslav Klose,Attack,Centre-Forward,Società Sportiva Lazio S.p.A.,30000000,2006-07-15
+2006,10,Xavi,Midfield,Central Midfield,FC Barcelona,28000000,2006-01-20
+2006,11,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,28000000,2006-06-14
+2006,12,Carles Puyol,Defender,Centre-Back,FC Barcelona,27000000,2006-01-20
+2006,13,Luca Toni,Attack,Centre-Forward,Hellas Verona,27000000,2006-04-02
+2006,14,Alberto Gilardino,Attack,Centre-Forward,Delfino Pescara 1936,27000000,2006-04-09
+2006,15,Michael Carrick,Midfield,Defensive Midfield,Manchester United,26500000,2006-07-30
+2006,16,Mahamadou Diarra,Midfield,Defensive Midfield,Fulham FC,26000000,2006-08-20
+2006,17,Arjen Robben,Attack,Right Winger,FC Groningen,25700001,2006-06-14
+2006,18,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,25000000,2006-04-09
+2006,19,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,25000000,2006-06-14
+2006,20,Rio Ferdinand,Defender,Centre-Back,Queens Park Rangers,25000000,2006-06-14
+2006,21,Joaquín,Attack,Right Winger,Real Betis Balompié,25000000,2006-08-25
+2006,22,Didier Drogba,Attack,Centre-Forward,Chelsea FC,24500000,2006-06-14
+2006,23,Petr Cech,Goalkeeper,Goalkeeper,Arsenal FC,23000000,2006-06-14
+2006,24,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,23000000,2006-08-06
+2006,25,David Beckham,Midfield,Right Midfield,Paris Saint-Germain,22000000,2006-01-12
+2006,26,David Villa,Attack,Centre-Forward,Atlético de Madrid,22000000,2006-06-02
+2006,27,Xabi Alonso,Midfield,Defensive Midfield,Bayern Munich,21500000,2006-06-14
+2006,28,Rafael van der Vaart,Midfield,Attacking Midfield,Esbjerg fB,21000000,2006-01-09
+2006,29,Antonio Cassano,Attack,Second Striker,UC Sampdoria,20500000,2006-01-12
+2006,30,Júlio Baptista,Midfield,Attacking Midfield,Málaga CF,20000000,2006-01-12
+2007,1,Kaká,Midfield,Attacking Midfield,AC Milan,70000000,2007-09-11
+2007,2,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,60000000,2007-09-12
+2007,3,Francesco Totti,Attack,Second Striker,Associazione Sportiva Roma,40000000,2007-04-19
+2007,4,Frank Lampard,Midfield,Central Midfield,Manchester City,39750000,2007-04-25
+2007,5,Didier Drogba,Attack,Centre-Forward,Chelsea FC,38500000,2007-04-25
+2007,6,Steven Gerrard,Midfield,Central Midfield,Liverpool FC,38500000,2007-09-01
+2007,7,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,38000000,2007-06-25
+2007,8,Wayne Rooney,Attack,Centre-Forward,Manchester United,36000000,2007-04-27
+2007,9,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,35000000,2007-05-27
+2007,10,David Villa,Attack,Centre-Forward,Atlético de Madrid,35000000,2007-06-21
+2007,11,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,35000000,2007-08-02
+2007,12,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,34000000,2007-04-25
+2007,13,Gianluigi Buffon,Goalkeeper,Goalkeeper,Juventus FC,33000000,2007-03-09
+2007,14,John Terry,Defender,Centre-Back,Chelsea FC,33000000,2007-04-27
+2007,15,Anderson,Midfield,Central Midfield,Manchester United,31500000,2007-08-02
+2007,16,Xavi,Midfield,Central Midfield,FC Barcelona,31000000,2007-06-25
+2007,17,Andrea Pirlo,Midfield,Defensive Midfield,Juventus FC,30000000,2007-05-03
+2007,18,Carles Puyol,Defender,Centre-Back,FC Barcelona,30000000,2007-06-25
+2007,19,Pepe,Defender,Centre-Back,FC Porto,30000000,2007-07-10
+2007,20,Arjen Robben,Attack,Right Winger,FC Groningen,30000000,2007-08-24
+2007,21,Robinho,Attack,Left Winger,Basaksehir FK,30000000,2007-08-24
+2007,22,Luca Toni,Attack,Centre-Forward,Hellas Verona,28500000,2007-04-19
+2007,23,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,28500000,2007-09-01
+2007,24,Joaquín,Attack,Right Winger,Real Betis Balompié,28000000,2007-08-24
+2007,25,Mahamadou Diarra,Midfield,Defensive Midfield,Fulham FC,28000000,2007-08-24
+2007,26,Petr Cech,Goalkeeper,Goalkeeper,Arsenal FC,27500000,2007-09-01
+2007,27,Rio Ferdinand,Defender,Centre-Back,Queens Park Rangers,27000000,2007-04-25
+2007,28,Dimitar Berbatov,Attack,Centre-Forward,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,27000000,2007-08-02
+2007,29,Wesley Sneijder,Midfield,Attacking Midfield,OGC Nice,27000000,2007-08-13
+2007,30,Iker Casillas,Goalkeeper,Goalkeeper,FC Porto,26000000,2007-08-24
+2008,1,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,60000000,2008-07-04
+2008,2,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,55000000,2008-07-10
+2008,3,Kaká,Midfield,Attacking Midfield,AC Milan,55000000,2008-09-01
+2008,4,Steven Gerrard,Midfield,Central Midfield,Liverpool FC,45000000,2008-02-04
+2008,5,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,45000000,2008-09-01
+2008,6,Didier Drogba,Attack,Centre-Forward,Chelsea FC,40000000,2008-02-04
+2008,7,Wayne Rooney,Attack,Centre-Forward,Manchester United,40000000,2008-02-04
+2008,8,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,40000000,2008-07-04
+2008,9,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,40000000,2008-07-22
+2008,10,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,38000000,2008-07-04
+2008,11,Xavi,Midfield,Central Midfield,FC Barcelona,38000000,2008-07-22
+2008,12,Frank Lampard,Midfield,Central Midfield,Manchester City,37000000,2008-07-04
+2008,13,Andrea Pirlo,Midfield,Defensive Midfield,Juventus FC,36000000,2008-02-15
+2008,14,Daniele De Rossi,Midfield,Defensive Midfield,Associazione Sportiva Roma,35000000,2008-07-04
+2008,15,David Villa,Attack,Centre-Forward,Atlético de Madrid,35000000,2008-07-17
+2008,16,Robinho,Attack,Left Winger,Basaksehir FK,34000000,2008-07-08
+2008,17,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,34000000,2008-07-10
+2008,18,Rio Ferdinand,Defender,Centre-Back,Queens Park Rangers,33000000,2008-07-04
+2008,19,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,32500000,2008-07-04
+2008,20,Gianluigi Buffon,Goalkeeper,Goalkeeper,Juventus FC,32000000,2008-07-03
+2008,21,Wesley Sneijder,Midfield,Attacking Midfield,OGC Nice,32000000,2008-07-08
+2008,22,Sergio Ramos,Defender,Centre-Back,CF Monterrey,32000000,2008-07-08
+2008,23,Dimitar Berbatov,Attack,Centre-Forward,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,32000000,2008-09-07
+2008,24,Franck Ribéry,Attack,Left Winger,US Salernitana 1919,30000000,2008-07-02
+2008,25,Iker Casillas,Goalkeeper,Goalkeeper,FC Porto,30000000,2008-07-08
+2008,26,Petr Cech,Goalkeeper,Goalkeeper,Arsenal FC,28000000,2008-02-04
+2008,27,Carlos Tevez,Attack,Second Striker,Juventus FC,28000000,2008-07-04
+2008,28,Arjen Robben,Attack,Right Winger,FC Groningen,28000000,2008-07-08
+2008,29,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,28000000,2008-07-11
+2008,30,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,27500000,2008-12-30
+2009,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,70000000,2009-12-03
+2009,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,70000000,2009-12-03
+2009,3,Kaká,Midfield,Attacking Midfield,AC Milan,60000000,2009-12-03
+2009,4,Steven Gerrard,Midfield,Central Midfield,Liverpool FC,50000000,2009-06-29
+2009,5,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,50000000,2009-07-22
+2009,6,Xavi,Midfield,Central Midfield,FC Barcelona,50000000,2009-12-03
+2009,7,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,46000000,2009-12-03
+2009,8,Frank Lampard,Midfield,Central Midfield,Manchester City,45000000,2009-06-29
+2009,9,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,45000000,2009-06-29
+2009,10,David Villa,Attack,Centre-Forward,Atlético de Madrid,45000000,2009-12-03
+2009,11,Wayne Rooney,Attack,Centre-Forward,Manchester United,42000000,2009-06-29
+2009,12,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,40000000,2009-02-23
+2009,13,Franck Ribéry,Attack,Left Winger,US Salernitana 1919,40000000,2009-06-10
+2009,14,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,40000000,2009-09-06
+2009,15,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,36000000,2009-12-03
+2009,16,Robinho,Attack,Left Winger,Basaksehir FK,35000000,2009-06-26
+2009,17,Nemanja Vidic‎,Defender,Centre-Back,Inter Milan,35000000,2009-06-29
+2009,18,Didier Drogba,Attack,Centre-Forward,Chelsea FC,35000000,2009-06-29
+2009,19,John Terry,Defender,Centre-Back,Chelsea FC,35000000,2009-06-29
+2009,20,Rio Ferdinand,Defender,Centre-Back,Queens Park Rangers,35000000,2009-06-29
+2009,21,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,35000000,2009-06-29
+2009,22,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,35000000,2009-12-03
+2009,23,Dimitar Berbatov,Attack,Centre-Forward,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,33000000,2009-06-29
+2009,24,Iker Casillas,Goalkeeper,Goalkeeper,FC Porto,32000000,2009-12-03
+2009,25,Gianluigi Buffon,Goalkeeper,Goalkeeper,Juventus FC,30500000,2009-08-06
+2009,26,Mario Gómez,Attack,Centre-Forward,VfB Stuttgart,30000000,2009-06-10
+2009,27,Arjen Robben,Attack,Right Winger,FC Groningen,30000000,2009-07-22
+2009,28,Xabi Alonso,Midfield,Defensive Midfield,Bayern Munich,30000000,2009-12-03
+2009,29,Dani Alves,Defender,Right-Back,FC Barcelona,30000000,2009-12-03
+2009,30,Diego,Midfield,Attacking Midfield,Fenerbahce,29000000,2009-06-10
+2010,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,100000000,2010-08-27
+2010,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,90000000,2010-08-27
+2010,3,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,60000000,2010-08-27
+2010,4,Wayne Rooney,Attack,Centre-Forward,Manchester United,55000000,2010-08-13
+2010,5,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,55000000,2010-08-13
+2010,6,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,50000000,2010-08-13
+2010,7,Xavi,Midfield,Central Midfield,FC Barcelona,50000000,2010-08-27
+2010,8,David Villa,Attack,Centre-Forward,Atlético de Madrid,50000000,2010-08-27
+2010,9,Wesley Sneijder,Midfield,Attacking Midfield,OGC Nice,45000000,2010-08-02
+2010,10,Franck Ribéry,Attack,Left Winger,US Salernitana 1919,45000000,2010-08-15
+2010,11,Kaká,Midfield,Attacking Midfield,AC Milan,45000000,2010-08-27
+2010,12,Steven Gerrard,Midfield,Central Midfield,Liverpool FC,42000000,2010-08-13
+2010,13,Arjen Robben,Attack,Right Winger,FC Groningen,40000000,2010-07-16
+2010,14,Daniele De Rossi,Midfield,Defensive Midfield,Associazione Sportiva Roma,38000000,2010-01-27
+2010,15,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,38000000,2010-08-13
+2010,16,Gonzalo Higuaín,Attack,Centre-Forward,Juventus FC,38000000,2010-12-28
+2010,17,Samuel Eto'o,Attack,Centre-Forward,Konyaspor,37500000,2010-08-02
+2010,18,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,36000000,2010-08-27
+2010,19,Alexandre Pato,Attack,Centre-Forward,Villarreal CF,35000000,2010-01-27
+2010,20,Bastian Schweinsteiger,Midfield,Central Midfield,Manchester United,35000000,2010-07-16
+2010,21,John Terry,Defender,Centre-Back,Chelsea FC,35000000,2010-08-13
+2010,22,Nemanja Vidic‎,Defender,Centre-Back,Inter Milan,35000000,2010-08-13
+2010,23,Iker Casillas,Goalkeeper,Goalkeeper,FC Porto,35000000,2010-08-27
+2010,24,Xabi Alonso,Midfield,Defensive Midfield,Bayern Munich,35000000,2010-08-27
+2010,25,Gerard Piqué,Defender,Centre-Back,FC Barcelona,35000000,2010-08-27
+2010,26,Carlos Tevez,Attack,Second Striker,Juventus FC,34000000,2010-08-13
+2010,27,Maicon,Defender,Right-Back,Associazione Sportiva Roma,32000000,2010-08-02
+2010,28,David Silva,Midfield,Attacking Midfield,Real Sociedad,32000000,2010-08-13
+2010,29,Esteban Cambiasso,Midfield,Defensive Midfield,Olympiakos Syndesmos Filathlon Peiraios,31000000,2010-08-02
+2010,30,Edin Dzeko,Attack,Centre-Forward,ACF Fiorentina,30000000,2010-06-15
+2011,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,100000000,2011-07-29
+2011,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,90000000,2011-07-29
+2011,3,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,65000000,2011-07-29
+2011,4,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,54000000,2011-08-08
+2011,5,Wayne Rooney,Attack,Centre-Forward,Manchester United,54000000,2011-08-08
+2011,6,Xavi,Midfield,Central Midfield,FC Barcelona,45000000,2011-07-29
+2011,7,David Villa,Attack,Centre-Forward,Atlético de Madrid,45000000,2011-07-29
+2011,8,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,42000000,2011-08-08
+2011,9,Wesley Sneijder,Midfield,Attacking Midfield,OGC Nice,40000000,2011-06-21
+2011,10,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,40000000,2011-07-29
+2011,11,Carlos Tevez,Attack,Second Striker,Juventus FC,40000000,2011-08-08
+2011,12,Franck Ribéry,Attack,Left Winger,US Salernitana 1919,38000000,2011-06-29
+2011,13,Gerard Piqué,Defender,Centre-Back,FC Barcelona,38000000,2011-07-20
+2011,14,Nemanja Vidic‎,Defender,Centre-Back,Inter Milan,37000000,2011-08-08
+2011,15,Zlatan Ibrahimović,Attack,Centre-Forward,AC Milan,35000000,2011-06-21
+2011,16,Mario Gómez,Attack,Centre-Forward,VfB Stuttgart,35000000,2011-06-29
+2011,17,Bastian Schweinsteiger,Midfield,Central Midfield,Manchester United,35000000,2011-06-29
+2011,18,Dani Alves,Defender,Right-Back,FC Barcelona,35000000,2011-07-29
+2011,19,Iker Casillas,Goalkeeper,Goalkeeper,FC Porto,35000000,2011-07-29
+2011,20,Xabi Alonso,Midfield,Defensive Midfield,Bayern Munich,35000000,2011-07-29
+2011,21,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,35000000,2011-08-08
+2011,22,Arjen Robben,Attack,Right Winger,FC Groningen,35000000,2011-10-18
+2011,23,Alexandre Pato,Attack,Centre-Forward,Villarreal CF,34000000,2011-06-21
+2011,24,Michael Essien,Midfield,Defensive Midfield,Panathinaikos Athlitikos Omilos,34000000,2011-08-08
+2011,25,David Silva,Midfield,Attacking Midfield,Real Sociedad,34000000,2011-08-08
+2011,26,Luka Modrić,Midfield,Central Midfield,AC Milan,33000000,2011-08-08
+2011,27,Thomas Müller,Attack,Second Striker,Vancouver Whitecaps FC,33000000,2011-09-01
+2011,28,Mesut Özil,Midfield,Attacking Midfield,Basaksehir FK,32000000,2011-07-29
+2011,29,Daniele De Rossi,Midfield,Defensive Midfield,Associazione Sportiva Roma,31000000,2011-06-21
+2011,30,Hulk,Attack,Centre-Forward,Fluminense Football Club,31000000,2011-09-21
+2012,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,120000000,2012-08-07
+2012,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,100000000,2012-08-07
+2012,3,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,70000000,2012-08-07
+2012,4,Wayne Rooney,Attack,Centre-Forward,Manchester United,65000000,2012-06-24
+2012,5,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,55000000,2012-08-07
+2012,6,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,51000000,2012-06-24
+2012,7,David Silva,Midfield,Attacking Midfield,Real Sociedad,50000000,2012-06-24
+2012,8,Radamel Falcao,Attack,Centre-Forward,Millonarios FC,50000000,2012-08-01
+2012,9,Robin van Persie,Attack,Centre-Forward,Feyenoord Rotterdam,47500000,2012-06-24
+2012,10,Hulk,Attack,Centre-Forward,Fluminense Football Club,45000000,2012-09-09
+2012,11,Mario Gómez,Attack,Centre-Forward,VfB Stuttgart,42000000,2012-06-29
+2012,12,Franck Ribéry,Attack,Left Winger,US Salernitana 1919,42000000,2012-06-29
+2012,13,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,42000000,2012-08-07
+2012,14,Gareth Bale,Attack,Right Winger,Real Madrid,40000000,2012-06-24
+2012,15,Eden Hazard,Attack,Left Winger,Real Madrid,40000000,2012-07-05
+2012,16,Gerard Piqué,Defender,Centre-Back,FC Barcelona,40000000,2012-08-07
+2012,17,Sergio Ramos,Defender,Centre-Back,CF Monterrey,40000000,2012-08-07
+2012,18,Ángel Di María,Attack,Right Winger,Club Atlético Rosario Central,40000000,2012-08-07
+2012,19,Mesut Özil,Midfield,Attacking Midfield,Basaksehir FK,40000000,2012-08-07
+2012,20,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,40000000,2012-08-17
+2012,21,Luka Modrić,Midfield,Central Midfield,AC Milan,40000000,2012-08-27
+2012,22,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,40000000,2012-12-05
+2012,23,Thiago Silva,Defender,Centre-Back,Fluminense Football Club,38000000,2012-06-08
+2012,24,Juan Mata,Midfield,Attacking Midfield,Melbourne Victory,38000000,2012-06-24
+2012,25,Alexis Sánchez,Attack,Second Striker,Sevilla FC,38000000,2012-08-07
+2012,26,Gonzalo Higuaín,Attack,Centre-Forward,Juventus FC,38000000,2012-08-17
+2012,27,Yaya Touré,Midfield,Central Midfield,Olympiakos Syndesmos Filathlon Peiraios,36500000,2012-06-24
+2012,28,Nani,Attack,Left Winger,CF Estrela Amadora,36500000,2012-06-24
+2012,29,Vincent Kompany,Defender,Centre-Back,RSC Anderlecht,35000000,2012-06-24
+2012,30,Fernando Torres,Attack,Centre-Forward,Atlético de Madrid,35000000,2012-06-24
+2013,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,120000000,2013-06-12
+2013,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,100000000,2013-06-12
+2013,3,Gareth Bale,Attack,Right Winger,Real Madrid,80000000,2013-09-17
+2013,4,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,65000000,2013-06-22
+2013,5,Radamel Falcao,Attack,Centre-Forward,Millonarios FC,60000000,2013-06-12
+2013,6,Edinson Cavani,Attack,Centre-Forward,Club Atlético Boca Juniors,60000000,2013-07-22
+2013,7,Wayne Rooney,Attack,Centre-Forward,Manchester United,50000000,2013-07-02
+2013,8,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,50000000,2013-07-30
+2013,9,Mesut Özil,Midfield,Attacking Midfield,Basaksehir FK,50000000,2013-09-18
+2013,10,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,45000000,2013-06-12
+2013,11,Hulk,Attack,Centre-Forward,Fluminense Football Club,45000000,2013-06-19
+2013,12,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,45000000,2013-06-22
+2013,13,Thomas Müller,Attack,Second Striker,Vancouver Whitecaps FC,45000000,2013-06-30
+2013,14,Mario Götze,Midfield,Attacking Midfield,Eintracht Frankfurt,45000000,2013-06-30
+2013,15,Robin van Persie,Attack,Centre-Forward,Feyenoord Rotterdam,45000000,2013-07-02
+2013,16,Juan Mata,Midfield,Attacking Midfield,Melbourne Victory,45000000,2013-07-02
+2013,17,Franck Ribéry,Attack,Left Winger,US Salernitana 1919,42000000,2013-06-30
+2013,18,Eden Hazard,Attack,Left Winger,Real Madrid,42000000,2013-07-02
+2013,19,Luis Suárez,Attack,Centre-Forward,Club Internacional de Fútbol Miami,42000000,2013-07-02
+2013,20,Thiago Silva,Defender,Centre-Back,Fluminense Football Club,40000000,2013-05-30
+2013,21,Sergio Ramos,Defender,Centre-Back,CF Monterrey,40000000,2013-06-12
+2013,22,Bastian Schweinsteiger,Midfield,Central Midfield,Manchester United,40000000,2013-06-30
+2013,23,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,40000000,2013-07-02
+2013,24,David Silva,Midfield,Attacking Midfield,Real Sociedad,40000000,2013-07-02
+2013,25,Marek Hamsik,Midfield,Central Midfield,Trabzonspor,40000000,2013-09-25
+2013,26,Arturo Vidal,Midfield,Central Midfield,,40000000,2013-09-25
+2013,27,Robert Lewandowski,Attack,Centre-Forward,FC Barcelona,39000000,2013-06-30
+2013,28,Javi Martínez,Midfield,Defensive Midfield,Bayern Munich,37000000,2013-06-30
+2013,29,Gerard Piqué,Defender,Centre-Back,FC Barcelona,36000000,2013-06-12
+2013,30,Lucas Moura,Attack,Right Winger,São Paulo Futebol Clube,35000000,2013-05-30
+2014,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,120000000,2014-07-20
+2014,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,120000000,2014-10-22
+2014,3,Gareth Bale,Attack,Right Winger,Real Madrid,80000000,2014-07-20
+2014,4,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,70000000,2014-07-20
+2014,5,Ángel Di María,Attack,Right Winger,Club Atlético Rosario Central,65000000,2014-10-05
+2014,6,Luis Suárez,Attack,Centre-Forward,Club Internacional de Fútbol Miami,60000000,2014-07-20
+2014,7,James Rodríguez,Midfield,Attacking Midfield,Club León FC,60000000,2014-07-22
+2014,8,Edinson Cavani,Attack,Centre-Forward,Club Atlético Boca Juniors,57000000,2014-08-01
+2014,9,Luka Modrić,Midfield,Central Midfield,AC Milan,55000000,2014-07-20
+2014,10,Radamel Falcao,Attack,Centre-Forward,Millonarios FC,55000000,2014-08-07
+2014,11,Thomas Müller,Attack,Second Striker,Vancouver Whitecaps FC,50000000,2014-07-10
+2014,12,Marco Reus,Midfield,Attacking Midfield,Los Angeles Galaxy,50000000,2014-07-10
+2014,13,Robert Lewandowski,Attack,Centre-Forward,FC Barcelona,50000000,2014-07-10
+2014,14,Mario Götze,Midfield,Attacking Midfield,Eintracht Frankfurt,48000000,2014-07-10
+2014,15,Eden Hazard,Attack,Left Winger,Real Madrid,48000000,2014-08-12
+2014,16,Paul Pogba,Midfield,Central Midfield,AS Monaco,45000000,2014-07-11
+2014,17,Arturo Vidal,Midfield,Central Midfield,,45000000,2014-07-11
+2014,18,Sergio Ramos,Defender,Centre-Back,CF Monterrey,45000000,2014-07-20
+2014,19,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,45000000,2014-07-20
+2014,20,Toni Kroos,Midfield,Central Midfield,Real Madrid,45000000,2014-07-20
+2014,21,Andrés Iniesta,Midfield,Central Midfield,FC Barcelona,45000000,2014-07-20
+2014,22,Hulk,Attack,Centre-Forward,Fluminense Football Club,45000000,2014-07-31
+2014,23,Wayne Rooney,Attack,Centre-Forward,Manchester United,45000000,2014-08-12
+2014,24,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,45000000,2014-08-12
+2014,25,Mesut Özil,Midfield,Attacking Midfield,Basaksehir FK,45000000,2014-08-12
+2014,26,Manuel Neuer,Goalkeeper,Goalkeeper,Bayern Munich,40000000,2014-07-10
+2014,27,Gonzalo Higuaín,Attack,Centre-Forward,Juventus FC,40000000,2014-07-11
+2014,28,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,40000000,2014-07-20
+2014,29,Koke,Midfield,Central Midfield,Atlético de Madrid,40000000,2014-07-20
+2014,30,Thiago Silva,Defender,Centre-Back,Fluminense Football Club,40000000,2014-08-01
+2015,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,120000000,2015-07-01
+2015,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,110000000,2015-11-22
+2015,3,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,100000000,2015-11-22
+2015,4,Luis Suárez,Attack,Centre-Forward,Club Internacional de Fútbol Miami,90000000,2015-11-22
+2015,5,Gareth Bale,Attack,Right Winger,Real Madrid,80000000,2015-07-01
+2015,6,James Rodríguez,Midfield,Attacking Midfield,Club León FC,80000000,2015-07-01
+2015,7,Thomas Müller,Attack,Second Striker,Vancouver Whitecaps FC,75000000,2015-10-16
+2015,8,Eden Hazard,Attack,Left Winger,Real Madrid,70000000,2015-07-01
+2015,9,Robert Lewandowski,Attack,Centre-Forward,FC Barcelona,70000000,2015-10-16
+2015,10,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,60000000,2015-07-01
+2015,11,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,60000000,2015-10-14
+2015,12,Paul Pogba,Midfield,Central Midfield,AS Monaco,55000000,2015-07-01
+2015,13,Alexis Sánchez,Attack,Second Striker,Sevilla FC,55000000,2015-07-01
+2015,14,Toni Kroos,Midfield,Central Midfield,Real Madrid,50000000,2015-07-01
+2015,15,Luka Modrić,Midfield,Central Midfield,AC Milan,50000000,2015-07-01
+2015,16,Cesc Fàbregas,Midfield,Central Midfield,AS Monaco,50000000,2015-07-01
+2015,17,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,50000000,2015-07-01
+2015,18,Koke,Midfield,Central Midfield,Atlético de Madrid,50000000,2015-07-01
+2015,19,Diego Costa,Attack,Centre-Forward,Wolverhampton Wanderers,50000000,2015-07-01
+2015,20,Ángel Di María,Attack,Right Winger,Club Atlético Rosario Central,50000000,2015-07-01
+2015,21,Raheem Sterling,Attack,Right Winger,Feyenoord Rotterdam,50000000,2015-10-14
+2015,22,Antoine Griezmann,Attack,Second Striker,Atlético de Madrid,50000000,2015-11-22
+2015,23,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,50000000,2015-11-22
+2015,24,Gonzalo Higuaín,Attack,Centre-Forward,Juventus FC,47000000,2015-11-05
+2015,25,Marco Reus,Midfield,Attacking Midfield,Los Angeles Galaxy,45000000,2015-07-01
+2015,26,Manuel Neuer,Goalkeeper,Goalkeeper,Bayern Munich,45000000,2015-07-01
+2015,27,Mario Götze,Midfield,Attacking Midfield,Eintracht Frankfurt,45000000,2015-07-01
+2015,28,Isco,Midfield,Attacking Midfield,Real Betis Balompié,45000000,2015-07-01
+2015,29,David Alaba,Defender,Centre-Back,Real Madrid,45000000,2015-10-16
+2015,30,Edinson Cavani,Attack,Centre-Forward,Club Atlético Boca Juniors,42000000,2015-06-06
+2016,1,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,120000000,2016-07-15
+2016,2,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,110000000,2016-07-15
+2016,3,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,100000000,2016-07-15
+2016,4,Gareth Bale,Attack,Right Winger,Real Madrid,90000000,2016-07-15
+2016,5,Luis Suárez,Attack,Centre-Forward,Club Internacional de Fútbol Miami,90000000,2016-07-15
+2016,6,Antoine Griezmann,Attack,Second Striker,Atlético de Madrid,80000000,2016-07-15
+2016,7,Paul Pogba,Midfield,Central Midfield,AS Monaco,80000000,2016-10-24
+2016,8,Robert Lewandowski,Attack,Centre-Forward,FC Barcelona,75000000,2016-07-22
+2016,9,Thomas Müller,Attack,Second Striker,Vancouver Whitecaps FC,75000000,2016-07-22
+2016,10,Gonzalo Higuaín,Attack,Centre-Forward,Juventus FC,75000000,2016-10-14
+2016,11,James Rodríguez,Midfield,Attacking Midfield,Club León FC,70000000,2016-07-15
+2016,12,Eden Hazard,Attack,Left Winger,Real Madrid,65000000,2016-08-01
+2016,13,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,60000000,2016-07-15
+2016,14,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,60000000,2016-07-15
+2016,15,Koke,Midfield,Central Midfield,Atlético de Madrid,60000000,2016-07-15
+2016,16,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,60000000,2016-08-01
+2016,17,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,60000000,2016-08-01
+2016,18,Toni Kroos,Midfield,Central Midfield,Real Madrid,60000000,2016-10-27
+2016,19,Alexis Sánchez,Attack,Second Striker,Sevilla FC,55000000,2016-08-01
+2016,20,Ángel Di María,Attack,Right Winger,Club Atlético Rosario Central,55000000,2016-11-01
+2016,21,Ivan Rakitic,Midfield,Central Midfield,HNK Hajduk Split,50000000,2016-07-15
+2016,22,Luka Modrić,Midfield,Central Midfield,AC Milan,50000000,2016-07-15
+2016,23,Mesut Özil,Midfield,Attacking Midfield,Basaksehir FK,50000000,2016-08-01
+2016,24,Paulo Dybala,Attack,Second Striker,Associazione Sportiva Roma,45000000,2016-07-15
+2016,25,Jérôme Boateng,Defender,Centre-Back,US Salernitana 1919,45000000,2016-07-22
+2016,26,Manuel Neuer,Goalkeeper,Goalkeeper,Bayern Munich,45000000,2016-07-22
+2016,27,Pierre-Emerick Aubameyang,Attack,Centre-Forward,Olympique Marseille,45000000,2016-07-22
+2016,28,David Alaba,Defender,Centre-Back,Real Madrid,45000000,2016-07-22
+2016,29,Raheem Sterling,Attack,Right Winger,Feyenoord Rotterdam,45000000,2016-08-01
+2016,30,Diego Costa,Attack,Centre-Forward,Wolverhampton Wanderers,45000000,2016-08-01
+2017,1,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,150000000,2017-10-12
+2017,2,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,120000000,2017-06-05
+2017,3,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,100000000,2017-06-05
+2017,4,Luis Suárez,Attack,Centre-Forward,Club Internacional de Fútbol Miami,90000000,2017-06-05
+2017,5,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,90000000,2017-10-12
+2017,6,Paulo Dybala,Attack,Second Striker,Associazione Sportiva Roma,85000000,2017-12-29
+2017,7,Antoine Griezmann,Attack,Second Striker,Atlético de Madrid,80000000,2017-06-05
+2017,8,Gareth Bale,Attack,Right Winger,Real Madrid,80000000,2017-06-05
+2017,9,Harry Kane,Attack,Centre-Forward,Bayern Munich,80000000,2017-10-23
+2017,10,Robert Lewandowski,Attack,Centre-Forward,FC Barcelona,80000000,2017-12-28
+2017,11,Paul Pogba,Midfield,Central Midfield,AS Monaco,75000000,2017-06-28
+2017,12,Eden Hazard,Attack,Left Winger,Real Madrid,75000000,2017-06-28
+2017,13,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,75000000,2017-10-23
+2017,14,Mauro Icardi,Attack,Centre-Forward,Galatasaray,75000000,2017-12-29
+2017,15,Toni Kroos,Midfield,Central Midfield,Real Madrid,70000000,2017-06-05
+2017,16,Romelu Lukaku,Attack,Centre-Forward,SSC Napoli,70000000,2017-10-23
+2017,17,Gonzalo Higuaín,Attack,Centre-Forward,Juventus FC,70000000,2017-12-29
+2017,18,Alexis Sánchez,Attack,Second Striker,Sevilla FC,65000000,2017-06-28
+2017,19,Sergio Agüero,Attack,Centre-Forward,FC Barcelona,65000000,2017-06-28
+2017,20,Philippe Coutinho,Midfield,Attacking Midfield,Club de Regatas Vasco da Gama,65000000,2017-10-23
+2017,21,Pierre-Emerick Aubameyang,Attack,Centre-Forward,Olympique Marseille,65000000,2017-12-28
+2017,22,Karim Benzema,Attack,Centre-Forward,Al-Hilal Saudi Football Club,60000000,2017-06-05
+2017,23,Koke,Midfield,Central Midfield,Atlético de Madrid,60000000,2017-06-05
+2017,24,Sergio Busquets,Midfield,Defensive Midfield,Club Internacional de Fútbol Miami,60000000,2017-06-05
+2017,25,Marco Verratti,Midfield,Central Midfield,Paris Saint-Germain,60000000,2017-10-12
+2017,26,Dele Alli,Midfield,Attacking Midfield,Como 1907,60000000,2017-10-23
+2017,27,Timo Werner,Attack,Centre-Forward,RB Leipzig,60000000,2017-12-28
+2017,28,Lorenzo Insigne,Attack,Left Winger,SSC Napoli,60000000,2017-12-29
+2017,29,Sergej Milinković-Savić,Midfield,Central Midfield,Al-Hilal Saudi Football Club,55000000,2017-12-29
+2017,30,N'Golo Kanté,Midfield,Defensive Midfield,Fenerbahce,50000000,2017-06-28
+2018,1,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,200000000,2018-12-17
+2018,2,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,180000000,2018-12-17
+2018,3,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,160000000,2018-12-21
+2018,4,Mohamed Salah,Attack,Right Winger,Liverpool FC,150000000,2018-12-19
+2018,5,Harry Kane,Attack,Centre-Forward,Bayern Munich,150000000,2018-12-19
+2018,6,Eden Hazard,Attack,Left Winger,Real Madrid,150000000,2018-12-19
+2018,7,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,150000000,2018-12-19
+2018,8,Antoine Griezmann,Attack,Second Striker,Atlético de Madrid,150000000,2018-12-21
+2018,9,Philippe Coutinho,Midfield,Attacking Midfield,Club de Regatas Vasco da Gama,140000000,2018-12-21
+2018,10,Raheem Sterling,Attack,Right Winger,Feyenoord Rotterdam,120000000,2018-12-19
+2018,11,Paulo Dybala,Attack,Second Striker,Associazione Sportiva Roma,110000000,2018-12-20
+2018,12,Leroy Sané,Attack,Right Winger,Galatasaray,100000000,2018-12-19
+2018,13,N'Golo Kanté,Midfield,Defensive Midfield,Fenerbahce,100000000,2018-12-19
+2018,14,Dele Alli,Midfield,Attacking Midfield,Como 1907,100000000,2018-12-19
+2018,15,Mauro Icardi,Attack,Centre-Forward,Galatasaray,100000000,2018-12-20
+2018,16,Cristiano Ronaldo,Attack,Centre-Forward,Al-Nassr Football Club,100000000,2018-12-20
+2018,17,Saúl Ñíguez,Midfield,Central Midfield,Clube de Regatas do Flamengo,90000000,2018-12-21
+2018,18,Romelu Lukaku,Attack,Centre-Forward,SSC Napoli,85000000,2018-12-19
+2018,19,Roberto Firmino,Attack,Centre-Forward,Al-Ahli Saudi Football Club,80000000,2018-12-19
+2018,20,Paul Pogba,Midfield,Central Midfield,AS Monaco,80000000,2018-12-19
+2018,21,Christian Eriksen,Midfield,Attacking Midfield,VfL Wolfsburg,80000000,2018-12-19
+2018,22,Ousmane Dembélé,Attack,Centre-Forward,Paris Saint-Germain,80000000,2018-12-21
+2018,23,Marco Asensio,Midfield,Attacking Midfield,Fenerbahce,80000000,2018-12-21
+2018,24,Marc-André ter Stegen,Goalkeeper,Goalkeeper,FC Barcelona,80000000,2018-12-21
+2018,25,Toni Kroos,Midfield,Central Midfield,Real Madrid,80000000,2018-12-21
+2018,26,Gareth Bale,Attack,Right Winger,Real Madrid,80000000,2018-12-21
+2018,27,Raphaël Varane,Defender,Centre-Back,Como 1907,80000000,2018-12-21
+2018,28,Jan Oblak,Goalkeeper,Goalkeeper,Atlético de Madrid,80000000,2018-12-21
+2018,29,Sadio Mané,Attack,Left Winger,Al-Nassr Football Club,75000000,2018-12-19
+2018,30,Virgil van Dijk,Defender,Centre-Back,Liverpool FC,75000000,2018-12-19
+2019,1,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,200000000,2019-12-19
+2019,2,Raheem Sterling,Attack,Right Winger,Feyenoord Rotterdam,160000000,2019-12-10
+2019,3,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,160000000,2019-12-19
+2019,4,Sadio Mané,Attack,Left Winger,Al-Nassr Football Club,150000000,2019-12-10
+2019,5,Mohamed Salah,Attack,Right Winger,Liverpool FC,150000000,2019-12-10
+2019,6,Harry Kane,Attack,Centre-Forward,Bayern Munich,150000000,2019-12-10
+2019,7,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,150000000,2019-12-10
+2019,8,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,140000000,2019-12-20
+2019,9,Jadon Sancho,Attack,Left Winger,Aston Villa,120000000,2019-12-17
+2019,10,Eden Hazard,Attack,Left Winger,Real Madrid,120000000,2019-12-20
+2019,11,Antoine Griezmann,Attack,Second Striker,Atlético de Madrid,120000000,2019-12-20
+2019,12,Trent Alexander-Arnold,Defender,Right-Back,Real Madrid,110000000,2019-12-10
+2019,13,Bernardo Silva,Midfield,Attacking Midfield,Manchester City,100000000,2019-12-10
+2019,14,N'Golo Kanté,Midfield,Defensive Midfield,Fenerbahce,100000000,2019-12-10
+2019,15,Leroy Sané,Attack,Right Winger,Galatasaray,100000000,2019-12-10
+2019,16,Paul Pogba,Midfield,Central Midfield,AS Monaco,100000000,2019-12-10
+2019,17,Virgil van Dijk,Defender,Centre-Back,Liverpool FC,100000000,2019-12-10
+2019,18,João Félix,Attack,Second Striker,Al-Nassr Football Club,100000000,2019-12-20
+2019,19,Jan Oblak,Goalkeeper,Goalkeeper,Atlético de Madrid,100000000,2019-12-20
+2019,20,Dele Alli,Midfield,Attacking Midfield,Como 1907,90000000,2019-12-10
+2019,21,Roberto Firmino,Attack,Centre-Forward,Al-Ahli Saudi Football Club,90000000,2019-12-10
+2019,22,Christian Eriksen,Midfield,Attacking Midfield,VfL Wolfsburg,90000000,2019-12-10
+2019,23,Alisson,Goalkeeper,Goalkeeper,Liverpool FC,90000000,2019-12-10
+2019,24,Kai Havertz,Attack,Centre-Forward,Arsenal FC,90000000,2019-12-17
+2019,25,Frenkie de Jong,Midfield,Central Midfield,FC Barcelona,90000000,2019-12-20
+2019,26,Marc-André ter Stegen,Goalkeeper,Goalkeeper,FC Barcelona,90000000,2019-12-20
+2019,27,Saúl Ñíguez,Midfield,Central Midfield,Clube de Regatas do Flamengo,90000000,2019-12-20
+2019,28,Paulo Dybala,Attack,Second Striker,Associazione Sportiva Roma,85000000,2019-12-12
+2019,29,Andrew Robertson,Defender,Left-Back,Liverpool FC,80000000,2019-12-10
+2019,30,Marcus Rashford,Attack,Left Winger,FC Barcelona,80000000,2019-12-10
+2020,1,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,180000000,2020-10-15
+2020,2,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,128000000,2020-10-15
+2020,3,Sadio Mané,Attack,Left Winger,Al-Nassr Football Club,120000000,2020-10-13
+2020,4,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,120000000,2020-10-13
+2020,5,Mohamed Salah,Attack,Right Winger,Liverpool FC,120000000,2020-10-13
+2020,6,Harry Kane,Attack,Centre-Forward,Bayern Munich,120000000,2020-10-13
+2020,7,Trent Alexander-Arnold,Defender,Right-Back,Real Madrid,110000000,2020-10-13
+2020,8,Raheem Sterling,Attack,Right Winger,Feyenoord Rotterdam,110000000,2020-12-17
+2020,9,Lionel Messi,Attack,Right Winger,Club Internacional de Fútbol Miami,100000000,2020-10-08
+2020,10,João Félix,Attack,Second Striker,Al-Nassr Football Club,100000000,2020-11-23
+2020,11,Jadon Sancho,Attack,Left Winger,Aston Villa,100000000,2020-11-26
+2020,12,Erling Haaland,Attack,Centre-Forward,Manchester City,100000000,2020-11-26
+2020,13,Serge Gnabry,Attack,Second Striker,Bayern Munich,90000000,2020-09-16
+2020,14,Jan Oblak,Goalkeeper,Goalkeeper,Atlético de Madrid,90000000,2020-10-08
+2020,15,Heung-min Son,Attack,Left Winger,Los Angeles Football Club,90000000,2020-12-17
+2020,16,Bruno Fernandes,Midfield,Attacking Midfield,Manchester United,90000000,2020-12-17
+2020,17,Romelu Lukaku,Attack,Centre-Forward,SSC Napoli,90000000,2020-12-29
+2020,18,Joshua Kimmich,Midfield,Defensive Midfield,Bayern Munich,85000000,2020-09-16
+2020,19,Kai Havertz,Attack,Centre-Forward,Arsenal FC,81000000,2020-10-13
+2020,20,Alphonso Davies,Defender,Left-Back,Bayern Munich,80000000,2020-09-16
+2020,21,Ansu Fati,Attack,Left Winger,AS Monaco,80000000,2020-10-08
+2020,22,Antoine Griezmann,Attack,Second Striker,Atlético de Madrid,80000000,2020-10-08
+2020,23,Marcus Rashford,Attack,Left Winger,FC Barcelona,80000000,2020-10-13
+2020,24,Virgil van Dijk,Defender,Centre-Back,Liverpool FC,80000000,2020-10-13
+2020,25,Alisson,Goalkeeper,Goalkeeper,Liverpool FC,80000000,2020-10-13
+2020,26,Marc-André ter Stegen,Goalkeeper,Goalkeeper,FC Barcelona,75000000,2020-10-08
+2020,27,Thibaut Courtois,Goalkeeper,Goalkeeper,Real Madrid,75000000,2020-10-08
+2020,28,Andrew Robertson,Defender,Left-Back,Liverpool FC,75000000,2020-10-13
+2020,29,Matthijs de Ligt,Defender,Centre-Back,Manchester United,75000000,2020-12-29
+2020,30,Roberto Firmino,Attack,Centre-Forward,Al-Ahli Saudi Football Club,72000000,2020-10-13
+2021,1,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,160000000,2021-12-16
+2021,2,Erling Haaland,Attack,Centre-Forward,Manchester City,150000000,2021-12-22
+2021,3,Romelu Lukaku,Attack,Centre-Forward,SSC Napoli,100000000,2021-12-23
+2021,4,Mohamed Salah,Attack,Right Winger,Liverpool FC,100000000,2021-12-23
+2021,5,Harry Kane,Attack,Centre-Forward,Bayern Munich,100000000,2021-12-23
+2021,6,Vinicius Junior,Attack,Left Winger,Real Madrid,100000000,2021-12-30
+2021,7,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,90000000,2021-12-16
+2021,8,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,90000000,2021-12-23
+2021,9,Bruno Fernandes,Midfield,Attacking Midfield,Manchester United,90000000,2021-12-23
+2021,10,Joshua Kimmich,Midfield,Defensive Midfield,Bayern Munich,85000000,2021-12-22
+2021,11,Jadon Sancho,Attack,Left Winger,Aston Villa,85000000,2021-12-23
+2021,12,Phil Foden,Midfield,Attacking Midfield,Manchester City,85000000,2021-12-23
+2021,13,Marcus Rashford,Attack,Left Winger,FC Barcelona,85000000,2021-12-23
+2021,14,Raheem Sterling,Attack,Right Winger,Feyenoord Rotterdam,85000000,2021-12-23
+2021,15,Trent Alexander-Arnold,Defender,Right-Back,Real Madrid,80000000,2021-12-23
+2021,16,Heung-min Son,Attack,Left Winger,Los Angeles Football Club,80000000,2021-12-23
+2021,17,Jack Grealish,Attack,Left Winger,Everton FC,80000000,2021-12-23
+2021,18,Sadio Mané,Attack,Left Winger,Al-Nassr Football Club,80000000,2021-12-23
+2021,19,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,80000000,2021-12-28
+2021,20,Pedri,Midfield,Central Midfield,FC Barcelona,80000000,2021-12-30
+2021,21,Marquinhos,Defender,Centre-Back,Paris Saint-Germain,75000000,2021-12-16
+2021,22,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,75000000,2021-12-22
+2021,23,Declan Rice,Midfield,Central Midfield,Arsenal FC,75000000,2021-12-23
+2021,24,Mason Mount,Midfield,Attacking Midfield,Manchester United,75000000,2021-12-23
+2021,25,Rúben Dias,Defender,Centre-Back,Manchester City,75000000,2021-12-23
+2021,26,Bernardo Silva,Midfield,Attacking Midfield,Manchester City,75000000,2021-12-23
+2021,27,Achraf Hakimi,Defender,Right-Back,Paris Saint-Germain,70000000,2021-12-16
+2021,28,Alphonso Davies,Defender,Left-Back,Bayern Munich,70000000,2021-12-22
+2021,29,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,70000000,2021-12-22
+2021,30,Serge Gnabry,Attack,Second Striker,Bayern Munich,70000000,2021-12-22
+2022,1,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,180000000,2022-12-23
+2022,2,Erling Haaland,Attack,Centre-Forward,Manchester City,170000000,2022-11-03
+2022,3,Vinicius Junior,Attack,Left Winger,Real Madrid,120000000,2022-11-07
+2022,4,Phil Foden,Midfield,Attacking Midfield,Manchester City,110000000,2022-11-03
+2022,5,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,110000000,2022-12-23
+2022,6,Federico Valverde,Midfield,Central Midfield,Real Madrid,100000000,2022-11-07
+2022,7,Pedri,Midfield,Central Midfield,FC Barcelona,100000000,2022-11-07
+2022,8,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,100000000,2022-11-09
+2022,9,Bukayo Saka,Attack,Right Winger,Arsenal FC,100000000,2022-12-23
+2022,10,Harry Kane,Attack,Centre-Forward,Bayern Munich,90000000,2022-11-03
+2022,11,Gavi,Midfield,Central Midfield,FC Barcelona,90000000,2022-11-07
+2022,12,Aurélien Tchouaméni,Midfield,Defensive Midfield,Real Madrid,90000000,2022-12-23
+2022,13,Rafael Leão,Attack,Left Winger,AC Milan,85000000,2022-11-11
+2022,14,Rodri,Midfield,Defensive Midfield,Manchester City,80000000,2022-11-03
+2022,15,Declan Rice,Midfield,Central Midfield,Arsenal FC,80000000,2022-11-03
+2022,16,Mohamed Salah,Attack,Right Winger,Liverpool FC,80000000,2022-11-03
+2022,17,Kevin De Bruyne,Midfield,Attacking Midfield,SSC Napoli,80000000,2022-11-03
+2022,18,Bernardo Silva,Midfield,Attacking Midfield,Manchester City,80000000,2022-11-03
+2022,19,Rodrygo,Attack,Right Winger,Real Madrid,80000000,2022-11-07
+2022,20,Christopher Nkunku,Attack,Centre-Forward,AC Milan,80000000,2022-11-09
+2022,21,Joshua Kimmich,Midfield,Defensive Midfield,Bayern Munich,80000000,2022-11-09
+2022,22,Dušan Vlahović,Attack,Centre-Forward,Juventus FC,80000000,2022-11-11
+2022,23,Neymar,Midfield,Attacking Midfield,Santos Futebol Clube,75000000,2022-11-02
+2022,24,Luis Díaz,Attack,Left Winger,Bayern Munich,75000000,2022-11-03
+2022,25,Mason Mount,Midfield,Attacking Midfield,Manchester United,75000000,2022-11-03
+2022,26,Gabriel Jesus,Attack,Centre-Forward,Arsenal FC,75000000,2022-11-03
+2022,27,Antony,Attack,Right Winger,Real Betis Balompié,75000000,2022-11-03
+2022,28,Rúben Dias,Defender,Centre-Back,Manchester City,75000000,2022-11-03
+2022,29,Bruno Fernandes,Midfield,Attacking Midfield,Manchester United,75000000,2022-11-03
+2022,30,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,75000000,2022-11-11
+2023,1,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,180000000,2023-12-18
+2023,2,Erling Haaland,Attack,Centre-Forward,Manchester City,180000000,2023-12-19
+2023,3,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,180000000,2023-12-22
+2023,4,Vinicius Junior,Attack,Left Winger,Real Madrid,150000000,2023-12-22
+2023,5,Bukayo Saka,Attack,Right Winger,Arsenal FC,120000000,2023-12-19
+2023,6,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,110000000,2023-12-14
+2023,7,Harry Kane,Attack,Centre-Forward,Bayern Munich,110000000,2023-12-14
+2023,8,Phil Foden,Midfield,Attacking Midfield,Manchester City,110000000,2023-12-19
+2023,9,Declan Rice,Midfield,Central Midfield,Arsenal FC,110000000,2023-12-19
+2023,10,Rodri,Midfield,Defensive Midfield,Manchester City,110000000,2023-12-19
+2023,11,Victor Osimhen,Attack,Centre-Forward,Galatasaray,110000000,2023-12-20
+2023,12,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,110000000,2023-12-20
+2023,13,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,100000000,2023-12-14
+2023,14,Rodrygo,Attack,Right Winger,Real Madrid,100000000,2023-12-22
+2023,15,Federico Valverde,Midfield,Central Midfield,Real Madrid,100000000,2023-12-22
+2023,16,Moisés Caicedo,Midfield,Defensive Midfield,Chelsea FC,90000000,2023-12-19
+2023,17,Julián Alvarez,Attack,Centre-Forward,Atlético de Madrid,90000000,2023-12-19
+2023,18,Martin Ødegaard,Midfield,Attacking Midfield,Arsenal FC,90000000,2023-12-19
+2023,19,Rafael Leão,Attack,Left Winger,AC Milan,90000000,2023-12-20
+2023,20,Aurélien Tchouaméni,Midfield,Defensive Midfield,Real Madrid,90000000,2023-12-22
+2023,21,Eduardo Camavinga,Midfield,Central Midfield,Real Madrid,90000000,2023-12-22
+2023,22,Gavi,Midfield,Central Midfield,FC Barcelona,90000000,2023-12-22
+2023,23,Pedri,Midfield,Central Midfield,FC Barcelona,90000000,2023-12-22
+2023,24,Gabriel Martinelli,Attack,Left Winger,Arsenal FC,85000000,2023-12-19
+2023,25,Bruno Guimarães,Midfield,Central Midfield,Newcastle United,85000000,2023-12-19
+2023,26,Leroy Sané,Attack,Right Winger,Galatasaray,80000000,2023-12-14
+2023,27,Enzo Fernández,Midfield,Central Midfield,Chelsea FC,80000000,2023-12-19
+2023,28,Bernardo Silva,Midfield,Attacking Midfield,Manchester City,80000000,2023-12-19
+2023,29,Rúben Dias,Defender,Centre-Back,Manchester City,80000000,2023-12-19
+2023,30,Josko Gvardiol,Defender,Centre-Back,Manchester City,80000000,2023-12-19
+2024,1,Erling Haaland,Attack,Centre-Forward,Manchester City,200000000,2024-12-16
+2024,2,Vinicius Junior,Attack,Left Winger,Real Madrid,200000000,2024-12-27
+2024,3,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,180000000,2024-12-27
+2024,4,Lamine Yamal,Attack,Right Winger,FC Barcelona,180000000,2024-12-27
+2024,5,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,160000000,2024-12-27
+2024,6,Bukayo Saka,Attack,Right Winger,Arsenal FC,150000000,2024-12-16
+2024,7,Phil Foden,Midfield,Attacking Midfield,Manchester City,140000000,2024-12-16
+2024,8,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,140000000,2024-12-20
+2024,9,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,140000000,2024-12-20
+2024,10,Cole Palmer,Midfield,Attacking Midfield,Chelsea FC,130000000,2024-12-16
+2024,11,Rodri,Midfield,Defensive Midfield,Manchester City,130000000,2024-12-16
+2024,12,Federico Valverde,Midfield,Central Midfield,Real Madrid,130000000,2024-12-27
+2024,13,Martin Ødegaard,Midfield,Attacking Midfield,Arsenal FC,110000000,2024-12-16
+2024,14,Declan Rice,Midfield,Central Midfield,Arsenal FC,110000000,2024-12-16
+2024,15,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,100000000,2024-12-18
+2024,16,Pedri,Midfield,Central Midfield,FC Barcelona,100000000,2024-12-27
+2024,17,Rodrygo,Attack,Right Winger,Real Madrid,100000000,2024-12-27
+2024,18,Harry Kane,Attack,Centre-Forward,Bayern Munich,90000000,2024-12-20
+2024,19,Luis Díaz,Attack,Left Winger,Bayern Munich,85000000,2024-12-16
+2024,20,Khvicha Kvaratskhelia,Attack,Left Winger,Paris Saint-Germain,85000000,2024-12-18
+2024,21,Moisés Caicedo,Midfield,Defensive Midfield,Chelsea FC,80000000,2024-12-16
+2024,22,Bruno Guimarães,Midfield,Central Midfield,Newcastle United,80000000,2024-12-16
+2024,23,Alexis Mac Allister,Midfield,Central Midfield,Liverpool FC,80000000,2024-12-16
+2024,24,William Saliba,Defender,Centre-Back,Arsenal FC,80000000,2024-12-16
+2024,25,Nicolò Barella,Midfield,Central Midfield,Inter Milan,80000000,2024-12-18
+2024,26,Xavi Simons,Midfield,Attacking Midfield,RB Leipzig,80000000,2024-12-20
+2024,27,Gavi,Midfield,Central Midfield,FC Barcelona,80000000,2024-12-27
+2024,28,Eduardo Camavinga,Midfield,Central Midfield,Real Madrid,80000000,2024-12-27
+2024,29,Julián Alvarez,Attack,Centre-Forward,Atlético de Madrid,80000000,2024-12-27
+2024,30,Raphinha,Attack,Left Winger,FC Barcelona,80000000,2024-12-27
+2025,1,Erling Haaland,Attack,Centre-Forward,Manchester City,200000000,2025-12-09
+2025,2,Lamine Yamal,Attack,Right Winger,FC Barcelona,200000000,2025-12-12
+2025,3,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,200000000,2025-12-12
+2025,4,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,160000000,2025-12-12
+2025,5,Vinicius Junior,Attack,Left Winger,Real Madrid,150000000,2025-12-12
+2025,6,Pedri,Midfield,Central Midfield,FC Barcelona,140000000,2025-12-12
+2025,7,Bukayo Saka,Attack,Right Winger,Arsenal FC,130000000,2025-12-09
+2025,8,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,130000000,2025-12-19
+2025,9,Michael Olise,Attack,Right Winger,Bayern Munich,130000000,2025-12-19
+2025,10,Cole Palmer,Midfield,Attacking Midfield,Chelsea FC,120000000,2025-12-09
+2025,11,Alexander Isak,Attack,Centre-Forward,Liverpool FC,120000000,2025-12-09
+2025,12,Declan Rice,Midfield,Central Midfield,Arsenal FC,120000000,2025-12-09
+2025,13,Federico Valverde,Midfield,Central Midfield,Real Madrid,120000000,2025-12-12
+2025,14,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,110000000,2025-12-09
+2025,15,Moisés Caicedo,Midfield,Defensive Midfield,Chelsea FC,110000000,2025-12-09
+2025,16,João Neves,Midfield,Central Midfield,Paris Saint-Germain,110000000,2025-12-15
+2025,17,Vitinha,Midfield,Defensive Midfield,Paris Saint-Germain,110000000,2025-12-15
+2025,18,Julián Alvarez,Attack,Centre-Forward,Atlético de Madrid,100000000,2025-12-12
+2025,19,Ousmane Dembélé,Attack,Centre-Forward,Paris Saint-Germain,100000000,2025-12-15
+2025,20,William Saliba,Defender,Centre-Back,Arsenal FC,90000000,2025-12-09
+2025,21,Ryan Gravenberch,Midfield,Defensive Midfield,Liverpool FC,90000000,2025-12-09
+2025,22,Arda Güler,Midfield,Attacking Midfield,Real Madrid,90000000,2025-12-12
+2025,23,Désiré Doué,Attack,Right Winger,Paris Saint-Germain,90000000,2025-12-15
+2025,24,Khvicha Kvaratskhelia,Attack,Left Winger,Paris Saint-Germain,90000000,2025-12-15
+2025,25,Enzo Fernández,Midfield,Central Midfield,Chelsea FC,85000000,2025-12-09
+2025,26,Alexis Mac Allister,Midfield,Central Midfield,Liverpool FC,85000000,2025-12-09
+2025,27,Hugo Ekitiké,Attack,Centre-Forward,Liverpool FC,85000000,2025-12-09
+2025,28,Dominik Szoboszlai,Midfield,Attacking Midfield,Liverpool FC,85000000,2025-12-09
+2025,29,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,85000000,2025-12-23
+2025,30,Estêvão,Attack,Right Winger,Chelsea FC,80000000,2025-12-09
+2026,1,Erling Haaland,Attack,Centre-Forward,Manchester City,200000000,2026-06-03
+2026,2,Lamine Yamal,Attack,Right Winger,FC Barcelona,200000000,2026-06-05
+2026,3,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,180000000,2026-06-05
+2026,4,Michael Olise,Attack,Right Winger,Bayern Munich,150000000,2026-05-27
+2026,5,Pedri,Midfield,Central Midfield,FC Barcelona,150000000,2026-06-05
+2026,6,João Neves,Midfield,Central Midfield,Paris Saint-Germain,140000000,2026-06-01
+2026,7,Khvicha Kvaratskhelia,Attack,Left Winger,Paris Saint-Germain,140000000,2026-06-01
+2026,8,Vitinha,Midfield,Defensive Midfield,Paris Saint-Germain,140000000,2026-06-01
+2026,9,Vinicius Junior,Attack,Left Winger,Real Madrid,140000000,2026-06-05
+2026,10,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,130000000,2026-06-05
+2026,11,Désiré Doué,Attack,Right Winger,Paris Saint-Germain,120000000,2026-06-01
+2026,12,Declan Rice,Midfield,Central Midfield,Arsenal FC,120000000,2026-06-03
+2026,13,Bukayo Saka,Attack,Right Winger,Arsenal FC,110000000,2026-06-03
+2026,14,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,100000000,2026-05-27
+2026,15,Ousmane Dembélé,Attack,Centre-Forward,Paris Saint-Germain,100000000,2026-06-01
+2026,16,Moisés Caicedo,Midfield,Defensive Midfield,Chelsea FC,100000000,2026-06-03
+2026,17,Cole Palmer,Midfield,Attacking Midfield,Chelsea FC,100000000,2026-06-03
+2026,18,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,100000000,2026-06-03
+2026,19,Dominik Szoboszlai,Midfield,Attacking Midfield,Liverpool FC,100000000,2026-06-03
+2026,20,William Saliba,Defender,Centre-Back,Arsenal FC,100000000,2026-06-03
+2026,21,Julián Alvarez,Attack,Centre-Forward,Atlético de Madrid,100000000,2026-06-05
+2026,22,Fermín López,Midfield,Attacking Midfield,FC Barcelona,100000000,2026-06-05
+2026,23,Yan Diomande,Attack,Left Winger,RB Leipzig,90000000,2026-05-27
+2026,24,Aleksandar Pavlovic,Midfield,Defensive Midfield,Bayern Munich,90000000,2026-05-27
+2026,25,Enzo Fernández,Midfield,Central Midfield,Chelsea FC,90000000,2026-06-03
+2026,26,Rayan Cherki,Midfield,Attacking Midfield,Manchester City,90000000,2026-06-03
+2026,27,Morgan Rogers,Midfield,Attacking Midfield,Aston Villa,90000000,2026-06-03
+2026,28,Arda Güler,Midfield,Attacking Midfield,Real Madrid,90000000,2026-06-05
+2026,29,Federico Valverde,Midfield,Central Midfield,Real Madrid,90000000,2026-06-05
+2026,30,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,85000000,2026-05-29

@@ -1,0 +1,84 @@
+import os
+import pandas as pd
+import kagglehub
+
+# Configuracion (modifica estos valores segun necesites)
+START_YEAR = 2025
+END_YEAR = 2026
+TOP_N = 100
+
+# Descargar (o usar cache local) del dataset de Transfermarkt
+dataset_path = kagglehub.dataset_download("davidcariboo/player-scores")
+
+# Cargar los archivos
+values = pd.read_csv(os.path.join(dataset_path, "player_valuations.csv"))
+players = pd.read_csv(os.path.join(dataset_path, "players.csv"))
+
+# Convertir fechas y extraer anio
+values["date"] = pd.to_datetime(values["date"])
+values["year"] = values["date"].dt.year
+
+# Filtrar solo el rango de anios deseado
+values = values[values["year"].between(START_YEAR, END_YEAR)]
+values = values.sort_values("date")
+
+# Obtener la ultima valoracion de cada jugador en cada anio
+yearly_values = (
+    values.groupby(["year", "player_id"], as_index=False)
+    .tail(1)
+)
+
+# Evitar colision de nombres si 'current_club_name' ya existe en values
+if "current_club_name" in yearly_values.columns:
+    yearly_values = yearly_values.drop(columns=["current_club_name"])
+
+# Agregar informacion de los jugadores
+players_info = players[
+    ["player_id", "name", "position", "sub_position", "current_club_name"]
+]
+
+yearly_values = yearly_values.merge(
+    players_info,
+    on="player_id",
+    how="left"
+)
+
+# Ordenar por valor de mercado dentro de cada anio
+yearly_values = yearly_values.sort_values(
+    ["year", "market_value_in_eur"],
+    ascending=[True, False]
+)
+
+# Seleccionar el Top N de cada anio
+top_players = yearly_values.groupby("year").head(TOP_N).copy()
+
+# Crear ranking anual
+top_players["ranking"] = top_players.groupby("year").cumcount() + 1
+
+# Seleccionar columnas finales
+top_players = top_players[
+    [
+        "year",
+        "ranking",
+        "name",
+        "position",
+        "sub_position",
+        "current_club_name",
+        "market_value_in_eur",
+        "date"
+    ]
+]
+
+# Crear carpeta data en la raiz del proyecto
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+os.makedirs(DATA_DIR, exist_ok=True)
+
+# Guardar CSV
+csv_path = os.path.join(DATA_DIR, f"top_{TOP_N}_{START_YEAR}_{END_YEAR}.csv")
+top_players.to_csv(csv_path, index=False, encoding="utf-8-sig")
+
+print("Datos historicos guardados correctamente.")
+print("Total de registros:", len(top_players))
+print("Anios disponibles:", sorted(top_players["year"].unique()))
+print("Archivo:", csv_path)
