@@ -1,0 +1,60 @@
+import os
+import pandas as pd
+import kagglehub
+
+# Configuracion
+YEAR = 2025
+COMPETITION_ID = "GB1"  # GB1 = Premier League
+TOP_N = 75
+
+# Usar cache local del dataset ya descargado
+dataset_path = kagglehub.dataset_download("davidcariboo/player-scores")
+
+# Cargar apariciones (partido por partido) y clubes
+appearances = pd.read_csv(os.path.join(dataset_path, "appearances.csv"))
+clubs = pd.read_csv(os.path.join(dataset_path, "clubs.csv"))[["club_id", "name"]]
+clubs = clubs.rename(columns={"name": "Equipo"})
+
+# Convertir fecha y filtrar por anio calendario (enero a diciembre) y liga
+appearances["date"] = pd.to_datetime(appearances["date"])
+appearances = appearances[
+    (appearances["date"].dt.year == YEAR) &
+    (appearances["competition_id"] == COMPETITION_ID)
+].sort_values("date")
+
+# Agregar nombre del club en el que jugo
+appearances = appearances.merge(
+    clubs,
+    left_on="player_club_id",
+    right_on="club_id",
+    how="left"
+)
+
+# Sumar goles y asistencias por jugador en todo el anio calendario
+yearly_scorers = (
+    appearances.groupby(["player_id", "player_name"], as_index=False)
+    .agg(
+        Equipo=("Equipo", "last"),  # Ultimo equipo con el que jugo ese anio
+        Goles=("goals", "sum"),
+        Asistencias=("assists", "sum")
+    )
+    .rename(columns={"player_name": "Jugador"})
+)
+
+# Ordenar por goles (y asistencias como desempate) y tomar el Top N
+yearly_scorers = (
+    yearly_scorers.sort_values(["Goles", "Asistencias"], ascending=[False, False])
+    .head(TOP_N)[["Jugador", "Equipo", "Goles", "Asistencias"]]
+)
+
+# Guardar CSV
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+os.makedirs(DATA_DIR, exist_ok=True)
+
+csv_path = os.path.join(DATA_DIR, f"scorers_PL_{YEAR}.csv")
+yearly_scorers.to_csv(csv_path, index=False, encoding="utf-8-sig")
+
+print(f"Goleadores de Premier League (enero-diciembre {YEAR}) guardados.")
+print(f"Total de jugadores: {len(yearly_scorers)}")
+print(f"Archivo: {csv_path}")
