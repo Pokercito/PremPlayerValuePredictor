@@ -37,3 +37,26 @@ print("/////////////////////////////////////////////////////////////////////////
 
 # for i in TwiceTop100:
 #     print(i)
+
+
+
+
+datos_finales = []
+
+for i in range(len(df1)):
+    for j in range(len(TwiceTop100)):
+        if df1.iloc[i]["Jugador"] == TwiceTop100[j][0] and (TwiceTop100[j][1] == "Attack" or TwiceTop100[j][2] == "Attacking Midfield"): #Solo jugadores de ataque y mediocampistas ofensivos
+            
+            ga_2025 = df1.iloc[i]["Goles"] + df1.iloc[i]["Asistencias"] #Goles mas asistencias sumadas
+            
+            datos_finales.append({
+                "Jugador": df1.iloc[i]["Jugador"],
+                "Valor_2024": TwiceTop100[j][3],
+                "GA_2025": ga_2025,
+                "Valor_2025": TwiceTop100[j][4]
+            })
+
+df_modelo = pd.DataFrame(datos_finales)
+df_modelo.to_csv("data/dataset_modelo.csv", index=False, encoding="utf-8-sig")
+
+print(f"CSV guardado correctamente con {len(df_modelo)} jugadores.")
