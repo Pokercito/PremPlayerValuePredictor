@@ -1,0 +1,401 @@
+﻿year,ranking,name,position,sub_position,current_club_name,market_value_in_eur,date
+2024,1,Erling Haaland,Attack,Centre-Forward,Manchester City,200000000,2024-12-16
+2024,2,Vinicius Junior,Attack,Left Winger,Real Madrid,200000000,2024-12-27
+2024,3,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,180000000,2024-12-27
+2024,4,Lamine Yamal,Attack,Right Winger,FC Barcelona,180000000,2024-12-27
+2024,5,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,160000000,2024-12-27
+2024,6,Bukayo Saka,Attack,Right Winger,Arsenal FC,150000000,2024-12-16
+2024,7,Phil Foden,Midfield,Attacking Midfield,Manchester City,140000000,2024-12-16
+2024,8,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,140000000,2024-12-20
+2024,9,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,140000000,2024-12-20
+2024,10,Cole Palmer,Midfield,Attacking Midfield,Chelsea FC,130000000,2024-12-16
+2024,11,Rodri,Midfield,Defensive Midfield,Manchester City,130000000,2024-12-16
+2024,12,Federico Valverde,Midfield,Central Midfield,Real Madrid,130000000,2024-12-27
+2024,13,Martin Ødegaard,Midfield,Attacking Midfield,Arsenal FC,110000000,2024-12-16
+2024,14,Declan Rice,Midfield,Central Midfield,Arsenal FC,110000000,2024-12-16
+2024,15,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,100000000,2024-12-18
+2024,16,Pedri,Midfield,Central Midfield,FC Barcelona,100000000,2024-12-27
+2024,17,Rodrygo,Attack,Right Winger,Real Madrid,100000000,2024-12-27
+2024,18,Harry Kane,Attack,Centre-Forward,Bayern Munich,90000000,2024-12-20
+2024,19,Luis Díaz,Attack,Left Winger,Bayern Munich,85000000,2024-12-16
+2024,20,Khvicha Kvaratskhelia,Attack,Left Winger,Paris Saint-Germain,85000000,2024-12-18
+2024,21,Moisés Caicedo,Midfield,Defensive Midfield,Chelsea FC,80000000,2024-12-16
+2024,22,Bruno Guimarães,Midfield,Central Midfield,Newcastle United,80000000,2024-12-16
+2024,23,Alexis Mac Allister,Midfield,Central Midfield,Liverpool FC,80000000,2024-12-16
+2024,24,William Saliba,Defender,Centre-Back,Arsenal FC,80000000,2024-12-16
+2024,25,Nicolò Barella,Midfield,Central Midfield,Inter Milan,80000000,2024-12-18
+2024,26,Xavi Simons,Midfield,Attacking Midfield,RB Leipzig,80000000,2024-12-20
+2024,27,Gavi,Midfield,Central Midfield,FC Barcelona,80000000,2024-12-27
+2024,28,Eduardo Camavinga,Midfield,Central Midfield,Real Madrid,80000000,2024-12-27
+2024,29,Julián Alvarez,Attack,Centre-Forward,Atlético de Madrid,80000000,2024-12-27
+2024,30,Raphinha,Attack,Left Winger,FC Barcelona,80000000,2024-12-27
+2024,31,Aurélien Tchouaméni,Midfield,Defensive Midfield,Real Madrid,80000000,2024-12-27
+2024,32,Enzo Fernández,Midfield,Central Midfield,Chelsea FC,75000000,2024-12-16
+2024,33,Rúben Dias,Defender,Centre-Back,Manchester City,75000000,2024-12-16
+2024,34,Josko Gvardiol,Defender,Centre-Back,Manchester City,75000000,2024-12-16
+2024,35,Gabriel,Defender,Centre-Back,Arsenal FC,75000000,2024-12-16
+2024,36,Dominik Szoboszlai,Midfield,Attacking Midfield,Liverpool FC,75000000,2024-12-16
+2024,37,Kai Havertz,Attack,Centre-Forward,Arsenal FC,75000000,2024-12-16
+2024,38,Trent Alexander-Arnold,Defender,Right-Back,Real Madrid,75000000,2024-12-16
+2024,39,Alexander Isak,Attack,Centre-Forward,Liverpool FC,75000000,2024-12-16
+2024,40,Rafael Leão,Attack,Left Winger,AC Milan,75000000,2024-12-18
+2024,41,Alessandro Bastoni,Defender,Centre-Back,Inter Milan,75000000,2024-12-18
+2024,42,Marcus Thuram,Attack,Centre-Forward,Inter Milan,75000000,2024-12-18
+2024,43,Viktor Gyökeres,Attack,Centre-Forward,Arsenal FC,75000000,2024-12-19
+2024,44,Victor Osimhen,Attack,Centre-Forward,Galatasaray,75000000,2024-12-23
+2024,45,Pau Cubarsí,Defender,Centre-Back,FC Barcelona,70000000,2024-12-27
+2024,46,Nico Williams,Attack,Left Winger,Athletic Bilbao,70000000,2024-12-27
+2024,47,Bradley Barcola,Attack,Left Winger,Paris Saint-Germain,65000000,2024-12-10
+2024,48,Darwin Núñez,Attack,Centre-Forward,Al-Hilal Saudi Football Club,65000000,2024-12-16
+2024,49,Cristian Romero,Defender,Centre-Back,Tottenham Hotspur,65000000,2024-12-16
+2024,50,Michael Olise,Attack,Right Winger,Bayern Munich,65000000,2024-12-20
+2024,51,João Neves,Midfield,Central Midfield,Paris Saint-Germain,60000000,2024-12-10
+2024,52,Warren Zaïre-Emery,Midfield,Central Midfield,Paris Saint-Germain,60000000,2024-12-10
+2024,53,Achraf Hakimi,Defender,Right-Back,Paris Saint-Germain,60000000,2024-12-10
+2024,54,Rasmus Højlund,Attack,Centre-Forward,SSC Napoli,60000000,2024-12-16
+2024,55,Anthony Gordon,Attack,Left Winger,Newcastle United,60000000,2024-12-16
+2024,56,Jérémy Doku,Attack,Left Winger,Manchester City,60000000,2024-12-16
+2024,57,Bernardo Silva,Midfield,Attacking Midfield,Manchester City,60000000,2024-12-16
+2024,58,Dejan Kulusevski,Midfield,Attacking Midfield,Tottenham Hotspur,60000000,2024-12-16
+2024,59,Cody Gakpo,Attack,Left Winger,Liverpool FC,60000000,2024-12-16
+2024,60,James Maddison,Midfield,Attacking Midfield,Tottenham Hotspur,60000000,2024-12-16
+2024,61,Bremer,Defender,Centre-Back,Juventus FC,60000000,2024-12-18
+2024,62,Federico Dimarco,Defender,Left-Back,Inter Milan,60000000,2024-12-18
+2024,63,Dušan Vlahović,Attack,Centre-Forward,Juventus FC,60000000,2024-12-18
+2024,64,Loïs Openda,Attack,Centre-Forward,Juventus FC,60000000,2024-12-20
+2024,65,Omar Marmoush,Attack,Centre-Forward,Manchester City,60000000,2024-12-20
+2024,66,Dani Olmo,Midfield,Attacking Midfield,FC Barcelona,60000000,2024-12-27
+2024,67,Jules Koundé,Defender,Right-Back,FC Barcelona,60000000,2024-12-27
+2024,68,Martín Zubimendi,Midfield,Defensive Midfield,Arsenal FC,60000000,2024-12-27
+2024,69,Nuno Mendes,Defender,Left-Back,Paris Saint-Germain,55000000,2024-12-10
+2024,70,Ousmane Dembélé,Attack,Centre-Forward,Paris Saint-Germain,55000000,2024-12-10
+2024,71,Vitinha,Midfield,Defensive Midfield,Paris Saint-Germain,55000000,2024-12-10
+2024,72,Levi Colwill,Defender,Centre-Back,Chelsea FC,55000000,2024-12-16
+2024,73,Gabriel Martinelli,Attack,Left Winger,Arsenal FC,55000000,2024-12-16
+2024,74,Pedro Neto,Attack,Right Winger,Chelsea FC,55000000,2024-12-16
+2024,75,Micky van de Ven,Defender,Centre-Back,Tottenham Hotspur,55000000,2024-12-16
+2024,76,Leny Yoro,Defender,Centre-Back,Manchester United,55000000,2024-12-16
+2024,77,Nicolas Jackson,Attack,Centre-Forward,Bayern Munich,55000000,2024-12-16
+2024,78,Kobbie Mainoo,Midfield,Central Midfield,Manchester United,55000000,2024-12-16
+2024,79,Savinho,Attack,Left Winger,Manchester City,55000000,2024-12-16
+2024,80,Marcus Rashford,Attack,Left Winger,FC Barcelona,55000000,2024-12-16
+2024,81,Bruno Fernandes,Midfield,Attacking Midfield,Manchester United,55000000,2024-12-16
+2024,82,Amadou Onana,Midfield,Defensive Midfield,Aston Villa,55000000,2024-12-16
+2024,83,Mohamed Salah,Attack,Right Winger,Liverpool FC,55000000,2024-12-16
+2024,84,Ryan Gravenberch,Midfield,Defensive Midfield,Liverpool FC,55000000,2024-12-16
+2024,85,Eberechi Eze,Midfield,Attacking Midfield,Arsenal FC,55000000,2024-12-16
+2024,86,Ben White,Defender,Right-Back,Arsenal FC,55000000,2024-12-16
+2024,87,Ollie Watkins,Attack,Centre-Forward,Aston Villa,55000000,2024-12-16
+2024,88,Ademola Lookman,Attack,Left Winger,Atalanta BC,55000000,2024-12-18
+2024,89,Ronald Araujo,Defender,Centre-Back,FC Barcelona,55000000,2024-12-27
+2024,90,Estêvão,Attack,Right Winger,Chelsea FC,50000000,2024-12-09
+2024,91,Gonçalo Ramos,Attack,Centre-Forward,Paris Saint-Germain,50000000,2024-12-10
+2024,92,João Pedro,Attack,Centre-Forward,Chelsea FC,50000000,2024-12-16
+2024,93,Matheus Cunha,Attack,Centre-Forward,Manchester United,50000000,2024-12-16
+2024,94,Mohammed Kudus,Attack,Right Winger,Tottenham Hotspur,50000000,2024-12-16
+2024,95,Murillo,Defender,Centre-Back,Nottingham Forest,50000000,2024-12-16
+2024,96,Alejandro Garnacho,Attack,Left Winger,Chelsea FC,50000000,2024-12-16
+2024,97,Bryan Mbeumo,Attack,Right Winger,Manchester United,50000000,2024-12-16
+2024,98,Manuel Ugarte,Midfield,Defensive Midfield,Manchester United,50000000,2024-12-16
+2024,99,Lisandro Martínez,Defender,Centre-Back,Manchester United,50000000,2024-12-16
+2024,100,Brennan Johnson,Attack,Right Winger,Tottenham Hotspur,50000000,2024-12-16
+2024,101,Diogo Jota,Attack,Left Winger,,50000000,2024-12-16
+2024,102,Ibrahima Konaté,Defender,Centre-Back,Liverpool FC,50000000,2024-12-16
+2024,103,Christopher Nkunku,Attack,Centre-Forward,AC Milan,50000000,2024-12-16
+2024,104,Éderson,Midfield,Central Midfield,Atalanta BC,50000000,2024-12-18
+2024,105,Tijjani Reijnders,Midfield,Central Midfield,Manchester City,50000000,2024-12-18
+2024,106,Teun Koopmeiners,Midfield,Defensive Midfield,Juventus FC,50000000,2024-12-18
+2024,107,Theo Hernández,Defender,Left-Back,Al-Hilal Saudi Football Club,50000000,2024-12-18
+2024,108,Christian Pulisic,Attack,Right Winger,AC Milan,50000000,2024-12-18
+2024,109,Samu Aghehowa,Attack,Centre-Forward,FC Porto,50000000,2024-12-19
+2024,110,Benjamin Sesko,Attack,Centre-Forward,Manchester United,50000000,2024-12-20
+2024,111,Castello Lukeba,Defender,Centre-Back,RB Leipzig,50000000,2024-12-20
+2024,112,Jamie Gittens,Attack,Left Winger,Chelsea FC,50000000,2024-12-20
+2024,113,Aleksandar Pavlovic,Midfield,Defensive Midfield,Bayern Munich,50000000,2024-12-20
+2024,114,Joshua Kimmich,Midfield,Defensive Midfield,Bayern Munich,50000000,2024-12-20
+2024,115,Jeremie Frimpong,Defender,Right-Back,Liverpool FC,50000000,2024-12-20
+2024,116,Alphonso Davies,Defender,Left-Back,Bayern Munich,50000000,2024-12-20
+2024,117,Dayot Upamecano,Defender,Centre-Back,Bayern Munich,50000000,2024-12-20
+2024,118,Fermín López,Midfield,Attacking Midfield,FC Barcelona,50000000,2024-12-27
+2024,119,Alejandro Balde,Defender,Left-Back,FC Barcelona,50000000,2024-12-27
+2024,120,Álex Baena,Attack,Left Winger,Atlético de Madrid,50000000,2024-12-27
+2024,121,Oihan Sancet,Midfield,Attacking Midfield,Athletic Bilbao,50000000,2024-12-27
+2024,122,Pablo Barrios,Midfield,Central Midfield,Atlético de Madrid,50000000,2024-12-27
+2024,123,Jonathan David,Attack,Centre-Forward,Juventus FC,45000000,2024-12-10
+2024,124,Kaoru Mitoma,Attack,Left Winger,Brighton & Hove Albion,45000000,2024-12-16
+2024,125,Riccardo Calafiori,Defender,Left-Back,Arsenal FC,45000000,2024-12-16
+2024,126,Pape Matar Sarr,Midfield,Central Midfield,Tottenham Hotspur,45000000,2024-12-16
+2024,127,Pedro Porro,Defender,Right-Back,Tottenham Hotspur,45000000,2024-12-16
+2024,128,Destiny Udogie,Defender,Left-Back,Tottenham Hotspur,45000000,2024-12-16
+2024,129,Jack Grealish,Attack,Left Winger,Everton FC,45000000,2024-12-16
+2024,130,Dominic Solanke,Attack,Centre-Forward,Tottenham Hotspur,45000000,2024-12-16
+2024,131,Jurriën Timber,Defender,Right-Back,Arsenal FC,45000000,2024-12-16
+2024,132,Pau Torres,Defender,Centre-Back,Aston Villa,45000000,2024-12-16
+2024,133,Marc Guéhi,Defender,Centre-Back,Manchester City,45000000,2024-12-16
+2024,134,Curtis Jones,Midfield,Central Midfield,Liverpool FC,45000000,2024-12-16
+2024,135,Mikel Merino,Midfield,Central Midfield,Arsenal FC,45000000,2024-12-16
+2024,136,Jarrod Bowen,Attack,Right Winger,West Ham United,45000000,2024-12-16
+2024,137,Matthijs de Ligt,Defender,Centre-Back,Manchester United,45000000,2024-12-16
+2024,138,Sven Botman,Defender,Centre-Back,Newcastle United,45000000,2024-12-16
+2024,139,Gabriel Jesus,Attack,Centre-Forward,Arsenal FC,45000000,2024-12-16
+2024,140,Giorgio Scalvini,Defender,Centre-Back,Atalanta BC,45000000,2024-12-18
+2024,141,Kenan Yıldız,Attack,Left Winger,Juventus FC,45000000,2024-12-18
+2024,142,Alessandro Buongiorno,Defender,Centre-Back,SSC Napoli,45000000,2024-12-18
+2024,143,Douglas Luiz,Midfield,Central Midfield,Nottingham Forest,45000000,2024-12-18
+2024,144,Gonçalo Inácio,Defender,Centre-Back,Sporting CP,45000000,2024-12-19
+2024,145,Morten Hjulmand,Midfield,Defensive Midfield,Sporting CP,45000000,2024-12-19
+2024,146,Victor Boniface,Attack,Centre-Forward,SV Werder Bremen,45000000,2024-12-20
+2024,147,Min-jae Kim,Defender,Centre-Back,Bayern Munich,45000000,2024-12-20
+2024,148,Leroy Sané,Attack,Right Winger,Galatasaray,45000000,2024-12-20
+2024,149,Arda Güler,Midfield,Attacking Midfield,Real Madrid,45000000,2024-12-27
+2024,150,Frenkie de Jong,Midfield,Central Midfield,FC Barcelona,45000000,2024-12-27
+2024,151,Jarrad Branthwaite,Defender,Centre-Back,Everton FC,42000000,2024-12-16
+2024,152,Joshua Zirkzee,Attack,Centre-Forward,Manchester United,42000000,2024-12-16
+2024,153,Enzo Millot,Midfield,Attacking Midfield,Al-Ahli Saudi Football Club,42000000,2024-12-20
+2024,154,Willian Pacho,Defender,Centre-Back,Paris Saint-Germain,40000000,2024-12-10
+2024,155,Maghnes Akliouche,Attack,Right Winger,AS Monaco,40000000,2024-12-10
+2024,156,Désiré Doué,Attack,Right Winger,Paris Saint-Germain,40000000,2024-12-10
+2024,157,Marquinhos,Defender,Centre-Back,Paris Saint-Germain,40000000,2024-12-10
+2024,158,Evan Ferguson,Attack,Centre-Forward,Associazione Sportiva Roma,40000000,2024-12-16
+2024,159,Roméo Lavia,Midfield,Defensive Midfield,Chelsea FC,40000000,2024-12-16
+2024,160,Matheus Nunes,Defender,Right-Back,Manchester City,40000000,2024-12-16
+2024,161,Jhon Durán,Attack,Centre-Forward,Fenerbahce,40000000,2024-12-16
+2024,162,Rico Lewis,Defender,Right-Back,Manchester City,40000000,2024-12-16
+2024,163,Morgan Rogers,Midfield,Attacking Midfield,Aston Villa,40000000,2024-12-16
+2024,164,Noni Madueke,Attack,Right Winger,Arsenal FC,40000000,2024-12-16
+2024,165,João Gomes,Midfield,Central Midfield,Wolverhampton Wanderers,40000000,2024-12-16
+2024,166,David Raya,Goalkeeper,Goalkeeper,Arsenal FC,40000000,2024-12-16
+2024,167,Manuel Akanji,Defender,Centre-Back,Manchester City,40000000,2024-12-16
+2024,168,Morgan Gibbs-White,Midfield,Attacking Midfield,Nottingham Forest,40000000,2024-12-16
+2024,169,Lucas Paquetá,Midfield,Attacking Midfield,West Ham United,40000000,2024-12-16
+2024,170,Joelinton,Midfield,Central Midfield,Newcastle United,40000000,2024-12-16
+2024,171,Diogo Dalot,Defender,Right-Back,Manchester United,40000000,2024-12-16
+2024,172,Johan Bakayoko,Attack,Right Winger,RB Leipzig,40000000,2024-12-17
+2024,173,Andrea Cambiaso,Defender,Left-Back,Juventus FC,40000000,2024-12-18
+2024,174,Hakan Çalhanoğlu,Midfield,Defensive Midfield,Inter Milan,40000000,2024-12-18
+2024,175,Benjamin Pavard,Defender,Centre-Back,Olympique Marseille,40000000,2024-12-18
+2024,176,Scott McTominay,Midfield,Central Midfield,SSC Napoli,40000000,2024-12-18
+2024,177,Ousmane Diomande,Defender,Centre-Back,Sporting CP,40000000,2024-12-19
+2024,178,Diogo Costa,Goalkeeper,Goalkeeper,FC Porto,40000000,2024-12-19
+2024,179,Piero Hincapié,Defender,Centre-Back,Arsenal FC,40000000,2024-12-20
+2024,180,Edmond Tapsoba,Defender,Centre-Back,Bayer 04 Leverkusen,40000000,2024-12-20
+2024,181,Hugo Ekitiké,Attack,Centre-Forward,Liverpool FC,40000000,2024-12-20
+2024,182,Alejandro Grimaldo,Defender,Left-Back,Bayer 04 Leverkusen,40000000,2024-12-20
+2024,183,Gregor Kobel,Goalkeeper,Goalkeeper,Borussia Dortmund,40000000,2024-12-20
+2024,184,João Palhinha,Midfield,Defensive Midfield,Tottenham Hotspur,40000000,2024-12-20
+2024,185,Serhou Guirassy,Attack,Centre-Forward,Borussia Dortmund,40000000,2024-12-20
+2024,186,Exequiel Palacios,Midfield,Central Midfield,Bayer 04 Leverkusen,40000000,2024-12-20
+2024,187,Nico Schlotterbeck,Defender,Centre-Back,Borussia Dortmund,40000000,2024-12-20
+2024,188,Dani Vivian,Defender,Centre-Back,Athletic Bilbao,40000000,2024-12-27
+2024,189,Endrick,Attack,Centre-Forward,Real Madrid,40000000,2024-12-27
+2024,190,Éder Militão,Defender,Centre-Back,Real Madrid,40000000,2024-12-27
+2024,191,Takefusa Kubo,Attack,Right Winger,Real Sociedad,40000000,2024-12-27
+2024,192,Giorgi Mamardashvili,Goalkeeper,Goalkeeper,Liverpool FC,40000000,2024-12-27
+2024,193,Conor Gallagher,Midfield,Central Midfield,Tottenham Hotspur,40000000,2024-12-27
+2024,194,Robin Le Normand,Defender,Centre-Back,Atlético de Madrid,40000000,2024-12-27
+2024,195,Ilya Zabarnyi,Defender,Centre-Back,Paris Saint-Germain,38000000,2024-12-16
+2024,196,Heung-min Son,Attack,Left Winger,Los Angeles Football Club,38000000,2024-12-16
+2024,197,Boubacar Kamara,Midfield,Defensive Midfield,Aston Villa,38000000,2024-12-16
+2024,198,Sandro Tonali,Midfield,Defensive Midfield,Newcastle United,38000000,2024-12-16
+2024,199,Leon Bailey,Attack,Right Winger,Associazione Sportiva Roma,38000000,2024-12-16
+2024,200,Charles De Ketelaere,Midfield,Attacking Midfield,Atalanta BC,38000000,2024-12-18
+2025,1,Erling Haaland,Attack,Centre-Forward,Manchester City,200000000,2025-12-09
+2025,2,Lamine Yamal,Attack,Right Winger,FC Barcelona,200000000,2025-12-12
+2025,3,Kylian Mbappé,Attack,Centre-Forward,Real Madrid,200000000,2025-12-12
+2025,4,Jude Bellingham,Midfield,Attacking Midfield,Real Madrid,160000000,2025-12-12
+2025,5,Vinicius Junior,Attack,Left Winger,Real Madrid,150000000,2025-12-12
+2025,6,Pedri,Midfield,Central Midfield,FC Barcelona,140000000,2025-12-12
+2025,7,Bukayo Saka,Attack,Right Winger,Arsenal FC,130000000,2025-12-09
+2025,8,Jamal Musiala,Midfield,Attacking Midfield,Bayern Munich,130000000,2025-12-19
+2025,9,Michael Olise,Attack,Right Winger,Bayern Munich,130000000,2025-12-19
+2025,10,Cole Palmer,Midfield,Attacking Midfield,Chelsea FC,120000000,2025-12-09
+2025,11,Alexander Isak,Attack,Centre-Forward,Liverpool FC,120000000,2025-12-09
+2025,12,Declan Rice,Midfield,Central Midfield,Arsenal FC,120000000,2025-12-09
+2025,13,Federico Valverde,Midfield,Central Midfield,Real Madrid,120000000,2025-12-12
+2025,14,Florian Wirtz,Midfield,Attacking Midfield,Liverpool FC,110000000,2025-12-09
+2025,15,Moisés Caicedo,Midfield,Defensive Midfield,Chelsea FC,110000000,2025-12-09
+2025,16,João Neves,Midfield,Central Midfield,Paris Saint-Germain,110000000,2025-12-15
+2025,17,Vitinha,Midfield,Defensive Midfield,Paris Saint-Germain,110000000,2025-12-15
+2025,18,Julián Alvarez,Attack,Centre-Forward,Atlético de Madrid,100000000,2025-12-12
+2025,19,Ousmane Dembélé,Attack,Centre-Forward,Paris Saint-Germain,100000000,2025-12-15
+2025,20,William Saliba,Defender,Centre-Back,Arsenal FC,90000000,2025-12-09
+2025,21,Ryan Gravenberch,Midfield,Defensive Midfield,Liverpool FC,90000000,2025-12-09
+2025,22,Arda Güler,Midfield,Attacking Midfield,Real Madrid,90000000,2025-12-12
+2025,23,Désiré Doué,Attack,Right Winger,Paris Saint-Germain,90000000,2025-12-15
+2025,24,Khvicha Kvaratskhelia,Attack,Left Winger,Paris Saint-Germain,90000000,2025-12-15
+2025,25,Enzo Fernández,Midfield,Central Midfield,Chelsea FC,85000000,2025-12-09
+2025,26,Alexis Mac Allister,Midfield,Central Midfield,Liverpool FC,85000000,2025-12-09
+2025,27,Hugo Ekitiké,Attack,Centre-Forward,Liverpool FC,85000000,2025-12-09
+2025,28,Dominik Szoboszlai,Midfield,Attacking Midfield,Liverpool FC,85000000,2025-12-09
+2025,29,Lautaro Martínez,Attack,Centre-Forward,Inter Milan,85000000,2025-12-23
+2025,30,Estêvão,Attack,Right Winger,Chelsea FC,80000000,2025-12-09
+2025,31,Phil Foden,Midfield,Attacking Midfield,Manchester City,80000000,2025-12-09
+2025,32,Pau Cubarsí,Defender,Centre-Back,FC Barcelona,80000000,2025-12-12
+2025,33,Raphinha,Attack,Left Winger,FC Barcelona,80000000,2025-12-12
+2025,34,Achraf Hakimi,Defender,Right-Back,Paris Saint-Germain,80000000,2025-12-15
+2025,35,Alessandro Bastoni,Defender,Centre-Back,Inter Milan,80000000,2025-12-23
+2025,36,Bruno Guimarães,Midfield,Central Midfield,Newcastle United,75000000,2025-12-09
+2025,37,Martin Ødegaard,Midfield,Attacking Midfield,Arsenal FC,75000000,2025-12-09
+2025,38,Martín Zubimendi,Midfield,Defensive Midfield,Arsenal FC,75000000,2025-12-09
+2025,39,Bryan Mbeumo,Attack,Right Winger,Manchester United,75000000,2025-12-09
+2025,40,Sandro Tonali,Midfield,Defensive Midfield,Newcastle United,75000000,2025-12-09
+2025,41,Gabriel,Defender,Centre-Back,Arsenal FC,75000000,2025-12-09
+2025,42,Rodri,Midfield,Defensive Midfield,Manchester City,75000000,2025-12-09
+2025,43,Aurélien Tchouaméni,Midfield,Defensive Midfield,Real Madrid,75000000,2025-12-12
+2025,44,Nuno Mendes,Defender,Left-Back,Paris Saint-Germain,75000000,2025-12-15
+2025,45,Victor Osimhen,Attack,Centre-Forward,Galatasaray,75000000,2025-12-17
+2025,46,Kenan Yıldız,Attack,Left Winger,Juventus FC,75000000,2025-12-23
+2025,47,Josko Gvardiol,Defender,Centre-Back,Manchester City,70000000,2025-12-09
+2025,48,Morgan Rogers,Midfield,Attacking Midfield,Aston Villa,70000000,2025-12-09
+2025,49,Matheus Cunha,Attack,Centre-Forward,Manchester United,70000000,2025-12-09
+2025,50,Jurriën Timber,Defender,Right-Back,Arsenal FC,70000000,2025-12-09
+2025,51,Nick Woltemade,Attack,Centre-Forward,Newcastle United,70000000,2025-12-09
+2025,52,Cody Gakpo,Attack,Left Winger,Liverpool FC,70000000,2025-12-09
+2025,53,Viktor Gyökeres,Attack,Centre-Forward,Arsenal FC,70000000,2025-12-09
+2025,54,Fermín López,Midfield,Attacking Midfield,FC Barcelona,70000000,2025-12-12
+2025,55,Dean Huijsen,Defender,Centre-Back,Real Madrid,70000000,2025-12-12
+2025,56,Trent Alexander-Arnold,Defender,Right-Back,Real Madrid,70000000,2025-12-12
+2025,57,Bradley Barcola,Attack,Left Winger,Paris Saint-Germain,70000000,2025-12-15
+2025,58,Willian Pacho,Defender,Centre-Back,Paris Saint-Germain,70000000,2025-12-15
+2025,59,Luis Díaz,Attack,Left Winger,Bayern Munich,70000000,2025-12-19
+2025,60,Dayot Upamecano,Defender,Centre-Back,Bayern Munich,70000000,2025-12-19
+2025,61,Rafael Leão,Attack,Left Winger,AC Milan,70000000,2025-12-23
+2025,62,Antoine Semenyo,Attack,Right Winger,Manchester City,65000000,2025-12-09
+2025,63,João Pedro,Attack,Centre-Forward,Chelsea FC,65000000,2025-12-09
+2025,64,Micky van de Ven,Defender,Centre-Back,Tottenham Hotspur,65000000,2025-12-09
+2025,65,Jérémy Doku,Attack,Left Winger,Manchester City,65000000,2025-12-09
+2025,66,Eberechi Eze,Midfield,Attacking Midfield,Arsenal FC,65000000,2025-12-09
+2025,67,Tijjani Reijnders,Midfield,Central Midfield,Manchester City,65000000,2025-12-09
+2025,68,Omar Marmoush,Attack,Centre-Forward,Manchester City,65000000,2025-12-09
+2025,69,Morgan Gibbs-White,Midfield,Attacking Midfield,Nottingham Forest,65000000,2025-12-09
+2025,70,Jules Koundé,Defender,Right-Back,FC Barcelona,65000000,2025-12-12
+2025,71,Aleksandar Pavlovic,Midfield,Defensive Midfield,Bayern Munich,65000000,2025-12-19
+2025,72,Harry Kane,Attack,Centre-Forward,Bayern Munich,65000000,2025-12-19
+2025,73,Nico Paz,Midfield,Attacking Midfield,Como 1907,65000000,2025-12-23
+2025,74,Xavi Simons,Midfield,Attacking Midfield,RB Leipzig,60000000,2025-12-09
+2025,75,Elliot Anderson,Midfield,Central Midfield,Nottingham Forest,60000000,2025-12-09
+2025,76,Benjamin Sesko,Attack,Centre-Forward,Manchester United,60000000,2025-12-09
+2025,77,Pedro Neto,Attack,Right Winger,Chelsea FC,60000000,2025-12-09
+2025,78,Anthony Gordon,Attack,Left Winger,Newcastle United,60000000,2025-12-09
+2025,79,Carlos Baleba,Midfield,Defensive Midfield,Brighton & Hove Albion,60000000,2025-12-09
+2025,80,Adam Wharton,Midfield,Defensive Midfield,Crystal Palace,60000000,2025-12-09
+2025,81,Rúben Dias,Defender,Centre-Back,Manchester City,60000000,2025-12-09
+2025,82,Cristian Romero,Defender,Centre-Back,Tottenham Hotspur,60000000,2025-12-09
+2025,83,Alejandro Balde,Defender,Left-Back,FC Barcelona,60000000,2025-12-12
+2025,84,Nico Williams,Attack,Left Winger,Athletic Bilbao,60000000,2025-12-12
+2025,85,Pablo Barrios,Midfield,Central Midfield,Atlético de Madrid,60000000,2025-12-12
+2025,86,Álvaro Carreras,Defender,Left-Back,Real Madrid,60000000,2025-12-12
+2025,87,Rodrygo,Attack,Right Winger,Real Madrid,60000000,2025-12-12
+2025,88,Dani Olmo,Midfield,Attacking Midfield,FC Barcelona,60000000,2025-12-12
+2025,89,Karim Adeyemi,Attack,Right Winger,Borussia Dortmund,60000000,2025-12-19
+2025,90,Lennart Karl,Midfield,Attacking Midfield,Bayern Munich,60000000,2025-12-19
+2025,91,Nicolò Barella,Midfield,Central Midfield,Inter Milan,60000000,2025-12-23
+2025,92,Marcus Thuram,Attack,Centre-Forward,Inter Milan,60000000,2025-12-23
+2025,93,Christian Pulisic,Attack,Right Winger,AC Milan,60000000,2025-12-23
+2025,94,Mohammed Kudus,Attack,Right Winger,Tottenham Hotspur,55000000,2025-12-09
+2025,95,Leny Yoro,Defender,Centre-Back,Manchester United,55000000,2025-12-09
+2025,96,Murillo,Defender,Centre-Back,Nottingham Forest,55000000,2025-12-09
+2025,97,Kai Havertz,Attack,Centre-Forward,Arsenal FC,55000000,2025-12-09
+2025,98,Marc Guéhi,Defender,Centre-Back,Manchester City,55000000,2025-12-09
+2025,99,Álex Baena,Attack,Left Winger,Atlético de Madrid,55000000,2025-12-12
+2025,100,Nico Schlotterbeck,Defender,Centre-Back,Borussia Dortmund,55000000,2025-12-19
+2025,101,Anthony Elanga,Attack,Right Winger,Newcastle United,50000000,2025-12-09
+2025,102,Rayan Cherki,Midfield,Attacking Midfield,Manchester City,50000000,2025-12-09
+2025,103,Piero Hincapié,Defender,Centre-Back,Arsenal FC,50000000,2025-12-09
+2025,104,Levi Colwill,Defender,Centre-Back,Chelsea FC,50000000,2025-12-09
+2025,105,Riccardo Calafiori,Defender,Left-Back,Arsenal FC,50000000,2025-12-09
+2025,106,Amad Diallo,Attack,Right Winger,Manchester United,50000000,2025-12-09
+2025,107,Noni Madueke,Attack,Right Winger,Arsenal FC,50000000,2025-12-09
+2025,108,Reece James,Defender,Right-Back,Chelsea FC,50000000,2025-12-09
+2025,109,Marc Cucurella,Defender,Left-Back,Chelsea FC,50000000,2025-12-09
+2025,110,Ibrahima Konaté,Defender,Centre-Back,Liverpool FC,50000000,2025-12-09
+2025,111,Eduardo Camavinga,Midfield,Central Midfield,Real Madrid,50000000,2025-12-12
+2025,112,Franco Mastantuono,Attack,Right Winger,Real Madrid,50000000,2025-12-12
+2025,113,Ferran Torres,Attack,Centre-Forward,FC Barcelona,50000000,2025-12-12
+2025,114,Warren Zaïre-Emery,Midfield,Central Midfield,Paris Saint-Germain,50000000,2025-12-15
+2025,115,Ilya Zabarnyi,Defender,Centre-Back,Paris Saint-Germain,50000000,2025-12-15
+2025,116,Mason Greenwood,Attack,Right Winger,Olympique Marseille,50000000,2025-12-15
+2025,117,Samu Aghehowa,Attack,Centre-Forward,FC Porto,50000000,2025-12-18
+2025,118,Morten Hjulmand,Midfield,Defensive Midfield,Sporting CP,50000000,2025-12-18
+2025,119,Alphonso Davies,Defender,Left-Back,Bayern Munich,50000000,2025-12-19
+2025,120,Manu Koné,Midfield,Central Midfield,Associazione Sportiva Roma,50000000,2025-12-23
+2025,121,Federico Dimarco,Defender,Left-Back,Inter Milan,50000000,2025-12-23
+2025,122,Jarrad Branthwaite,Defender,Centre-Back,Everton FC,45000000,2025-12-09
+2025,123,Gabriel Martinelli,Attack,Left Winger,Arsenal FC,45000000,2025-12-09
+2025,124,Iliman Ndiaye,Attack,Right Winger,Everton FC,45000000,2025-12-09
+2025,125,Alejandro Garnacho,Attack,Left Winger,Chelsea FC,45000000,2025-12-09
+2025,126,Savinho,Attack,Left Winger,Manchester City,45000000,2025-12-09
+2025,127,Gianluigi Donnarumma,Goalkeeper,Goalkeeper,Manchester City,45000000,2025-12-09
+2025,128,Nico González,Midfield,Defensive Midfield,Manchester City,45000000,2025-12-09
+2025,129,Dejan Kulusevski,Midfield,Attacking Midfield,Tottenham Hotspur,45000000,2025-12-09
+2025,130,Frenkie de Jong,Midfield,Central Midfield,FC Barcelona,45000000,2025-12-12
+2025,131,Maghnes Akliouche,Attack,Right Winger,AS Monaco,45000000,2025-12-15
+2025,132,Geovany Quenda,Attack,Right Winger,Sporting CP,45000000,2025-12-18
+2025,133,Ousmane Diomande,Defender,Centre-Back,Sporting CP,45000000,2025-12-18
+2025,134,Gonçalo Inácio,Defender,Centre-Back,Sporting CP,45000000,2025-12-18
+2025,135,Castello Lukeba,Defender,Centre-Back,RB Leipzig,45000000,2025-12-19
+2025,136,Yan Diomande,Attack,Left Winger,RB Leipzig,45000000,2025-12-19
+2025,137,Can Uzun,Midfield,Attacking Midfield,Eintracht Frankfurt,45000000,2025-12-19
+2025,138,Nicolas Jackson,Attack,Centre-Forward,Bayern Munich,45000000,2025-12-19
+2025,139,Felix Nmecha,Midfield,Central Midfield,Borussia Dortmund,45000000,2025-12-19
+2025,140,Angelo Stiller,Midfield,Defensive Midfield,VfB Stuttgart,45000000,2025-12-19
+2025,141,Rasmus Højlund,Attack,Centre-Forward,SSC Napoli,45000000,2025-12-23
+2025,142,Alessandro Buongiorno,Defender,Centre-Back,SSC Napoli,45000000,2025-12-23
+2025,143,Scott McTominay,Midfield,Central Midfield,SSC Napoli,45000000,2025-12-23
+2025,144,Moise Kean,Attack,Centre-Forward,ACF Fiorentina,45000000,2025-12-23
+2025,145,Amadou Onana,Midfield,Defensive Midfield,Aston Villa,42000000,2025-12-09
+2025,146,Diogo Jota,Attack,Left Winger,,40000000,2025-05-30
+2025,147,Rayan Aït-Nouri,Defender,Left-Back,Manchester City,40000000,2025-12-09
+2025,148,Pedro Porro,Defender,Right-Back,Tottenham Hotspur,40000000,2025-12-09
+2025,149,Destiny Udogie,Defender,Left-Back,Tottenham Hotspur,40000000,2025-12-09
+2025,150,Tino Livramento,Defender,Right-Back,Newcastle United,40000000,2025-12-09
+2025,151,Malick Thiaw,Defender,Centre-Back,Newcastle United,40000000,2025-12-09
+2025,152,Myles Lewis-Skelly,Defender,Left-Back,Arsenal FC,40000000,2025-12-09
+2025,153,Yankuba Minteh,Attack,Right Winger,Brighton & Hove Albion,40000000,2025-12-09
+2025,154,Ethan Nwaneri,Midfield,Attacking Midfield,Olympique Marseille,40000000,2025-12-09
+2025,155,Evanilson,Attack,Centre-Forward,AFC Bournemouth,40000000,2025-12-09
+2025,156,Milos Kerkez,Defender,Left-Back,Liverpool FC,40000000,2025-12-09
+2025,157,Jamie Gittens,Attack,Left Winger,Chelsea FC,40000000,2025-12-09
+2025,158,Kobbie Mainoo,Midfield,Central Midfield,Manchester United,40000000,2025-12-09
+2025,159,Lucas Bergvall,Midfield,Central Midfield,Tottenham Hotspur,40000000,2025-12-09
+2025,160,Nico O'Reilly,Defender,Left-Back,Manchester City,40000000,2025-12-09
+2025,161,Andrey Santos,Midfield,Central Midfield,Chelsea FC,40000000,2025-12-09
+2025,162,João Gomes,Midfield,Central Midfield,Wolverhampton Wanderers,40000000,2025-12-09
+2025,163,Bruno Fernandes,Midfield,Attacking Midfield,Manchester United,40000000,2025-12-09
+2025,164,Jean-Philippe Mateta,Attack,Centre-Forward,Crystal Palace,40000000,2025-12-09
+2025,165,Boubacar Kamara,Midfield,Defensive Midfield,Aston Villa,40000000,2025-12-09
+2025,166,Jørgen Strand Larsen,Attack,Centre-Forward,Wolverhampton Wanderers,40000000,2025-12-09
+2025,167,Curtis Jones,Midfield,Central Midfield,Liverpool FC,40000000,2025-12-09
+2025,168,Matthijs de Ligt,Defender,Centre-Back,Manchester United,40000000,2025-12-09
+2025,169,Dan Ndoye,Attack,Right Winger,Nottingham Forest,40000000,2025-12-09
+2025,170,Oihan Sancet,Midfield,Attacking Midfield,Athletic Bilbao,40000000,2025-12-12
+2025,171,Gavi,Midfield,Central Midfield,FC Barcelona,40000000,2025-12-12
+2025,172,Giuliano Simeone,Attack,Right Winger,Atlético de Madrid,40000000,2025-12-12
+2025,173,Marcus Rashford,Attack,Left Winger,FC Barcelona,40000000,2025-12-12
+2025,174,Ayyoub Bouaddi,Midfield,Central Midfield,LOSC Lille,40000000,2025-12-15
+2025,175,Senny Mayulu,Midfield,Central Midfield,Paris Saint-Germain,40000000,2025-12-15
+2025,176,Fabián Ruiz,Midfield,Central Midfield,Paris Saint-Germain,40000000,2025-12-15
+2025,177,Rodrigo Mora,Midfield,Attacking Midfield,FC Porto,40000000,2025-12-18
+2025,178,Diogo Costa,Goalkeeper,Goalkeeper,FC Porto,40000000,2025-12-18
+2025,179,Mateo Retegui,Attack,Centre-Forward,Al-Qadsiah Saudi Football Club,40000000,2025-12-18
+2025,180,Jarell Quansah,Defender,Centre-Back,Bayer 04 Leverkusen,40000000,2025-12-19
+2025,181,Hugo Larsson,Midfield,Central Midfield,Eintracht Frankfurt,40000000,2025-12-19
+2025,182,Said El Mala,Attack,Left Winger,1.FC Köln,40000000,2025-12-19
+2025,183,Tom Bischof,Midfield,Central Midfield,Bayern Munich,40000000,2025-12-19
+2025,184,Luka Vuskovic,Defender,Centre-Back,Tottenham Hotspur,40000000,2025-12-19
+2025,185,Serhou Guirassy,Attack,Centre-Forward,Borussia Dortmund,40000000,2025-12-19
+2025,186,Gregor Kobel,Goalkeeper,Goalkeeper,Borussia Dortmund,40000000,2025-12-19
+2025,187,Joshua Kimmich,Midfield,Defensive Midfield,Bayern Munich,40000000,2025-12-19
+2025,188,Éderson,Midfield,Central Midfield,Atalanta BC,40000000,2025-12-23
+2025,189,Khéphren Thuram,Midfield,Central Midfield,Juventus FC,40000000,2025-12-23
+2025,190,Loïs Openda,Attack,Centre-Forward,Juventus FC,40000000,2025-12-23
+2025,191,Matheus Nunes,Defender,Right-Back,Manchester City,38000000,2025-12-09
+2025,192,Jeremie Frimpong,Defender,Right-Back,Liverpool FC,38000000,2025-12-09
+2025,193,Bart Verbruggen,Goalkeeper,Goalkeeper,Brighton & Hove Albion,35000000,2025-12-09
+2025,194,Yéremy Pino,Attack,Right Winger,Villarreal CF,35000000,2025-12-09
+2025,195,Pape Matar Sarr,Midfield,Central Midfield,Tottenham Hotspur,35000000,2025-12-09
+2025,196,Jan Paul van Hecke,Defender,Centre-Back,Brighton & Hove Albion,35000000,2025-12-09
+2025,197,Cristhian Mosquera,Defender,Centre-Back,Arsenal FC,35000000,2025-12-09
+2025,198,Liam Delap,Attack,Centre-Forward,Chelsea FC,35000000,2025-12-09
+2025,199,Malo Gusto,Defender,Right-Back,Chelsea FC,35000000,2025-12-09
+2025,200,Lisandro Martínez,Defender,Centre-Back,Manchester United,35000000,2025-12-09

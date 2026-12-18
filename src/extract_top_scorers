@@ -5,7 +5,7 @@ import kagglehub
 # Configuracion
 YEAR = 2025
 COMPETITION_ID = "GB1"  # GB1 = Premier League
-TOP_N = 75
+TOP_N = 150
 
 # Usar cache local del dataset ya descargado
 dataset_path = kagglehub.dataset_download("davidcariboo/player-scores")
