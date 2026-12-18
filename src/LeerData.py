@@ -1,7 +1,7 @@
 import pandas as pd
 
 df1 = pd.read_csv("data/scorers_PL_2025.csv")
-df2 = pd.read_csv("data/top_100_2024_2025.csv")
+df2 = pd.read_csv("data/top_200_2024_2025.csv")
 
 # print(df1.columns)
 # print(df1["Goles"])

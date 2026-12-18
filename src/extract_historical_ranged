@@ -5,7 +5,7 @@ import kagglehub
 # Configuracion (modifica estos valores segun necesites)
 START_YEAR = 2024
 END_YEAR = 2025
-TOP_N = 100
+TOP_N = 200
 
 # Descargar (o usar cache local) del dataset de Transfermarkt
 dataset_path = kagglehub.dataset_download("davidcariboo/player-scores")
